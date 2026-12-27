@@ -17,13 +17,23 @@ const mapa=L.map('mapa',{zoomControl:false,maxZoom:22,zoomSnap:.5,preferCanvas:f
 L.control.zoom({position:'topright',zoomInTitle:'Acercar',zoomOutTitle:'Alejar'}).addTo(mapa);L.control.scale({imperial:false,position:'bottomright'}).addTo(mapa);
 mapa.attributionControl.setPrefix(false);
 const ESRI='https://server.arcgisonline.com/ArcGIS/rest/services/',IGN='https://wms.ign.gob.ar/geoserver/gwc/service/tms/1.0.0/';
-const BASES={gris:['Argenmap gris (IGN)',IGN+'mapabase_gris@EPSG%3A3857@png/{z}/{x}/{y}.png',{tms:true,maxNativeZoom:17,attribution:'Argenmap © IGN'}],topo:['Argenmap topográfico (IGN)',IGN+'mapabase_topo@EPSG%3A3857@png/{z}/{x}/{y}.png',{tms:true,maxNativeZoom:17,attribution:'Argenmap © IGN'}],sat:['Imagen satelital (Esri)',ESRI+'World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxNativeZoom:18,attribution:'Imágenes © Esri, Maxar, Earthstar Geographics'}],osm:['Calles (OpenStreetMap)','https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxNativeZoom:19,attribution:'© colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}],relieve:['Relieve sombreado (Esri)',ESRI+'Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}',{maxNativeZoom:16,attribution:'Relieve © Esri'}],nada:['Sin fondo']};
-let base,baseId;
+const BASES={gris:['Argenmap gris (IGN)',IGN+'mapabase_gris@EPSG%3A3857@png/{z}/{x}/{y}.png',{tms:true,maxNativeZoom:17,attribution:'Argenmap © IGN'}],topo:['Argenmap topográfico (IGN)',IGN+'mapabase_topo@EPSG%3A3857@png/{z}/{x}/{y}.png',{tms:true,maxNativeZoom:17,attribution:'Argenmap © IGN'}],osm:['Calles (OpenStreetMap)','https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxNativeZoom:19,attribution:'© colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}],relieve:['Relieve sombreado (Esri)',ESRI+'Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}',{maxNativeZoom:16,attribution:'Relieve © Esri'}],nada:['Ninguno']};
+let base,baseId,listo=false;
 /* sobre la imagen satelital los tonos oscuros se pierden: se aclaran */
-const tono=c=>{if(baseId!='sat')return c;const n=parseInt(c.slice(1),16),a=[n>>16,n>>8&255,n&255],m=Math.max(...a,1);return'#'+a.map(v=>Math.round(v*255/m*.55+255*.45).toString(16).padStart(2,'0')).join('')};
-function ponerBase(id){if(!BASES[id])id='gris';if(base)base.remove();base=null;baseId=id;$('#base').value=id;const b=BASES[id];if(b[1])base=L.tileLayer(b[1],{maxZoom:22,opacity:+$('#baseOp').value,...b[2]}).addTo(mapa)}
+const tono=c=>{if(!claro)return c;const n=parseInt(c.slice(1),16),a=[n>>16,n>>8&255,n&255],m=Math.max(...a,1);return'#'+a.map(v=>Math.round(v*255/m*.55+255*.45).toString(16).padStart(2,'0')).join('')};
+/* la satelital va siempre al fondo; encima puede ir un mapa de referencia */
+mapa.createPane('sat').style.zIndex=150;const SAT=L.tileLayer(ESRI+'World_Imagery/MapServer/tile/{z}/{y}/{x}',{pane:'sat',maxZoom:22,maxNativeZoom:18,attribution:'Imágenes © Esri, Maxar, Earthstar Geographics'});
+const satOn=()=>$('#satOn').checked,sobreFoto=()=>satOn()&&+$('#satOp').value>.45&&(!base||+$('#baseOp').value<.5);
+function ponerSat(){SAT.setOpacity(+$('#satOp').value);satOn()?SAT.addTo(mapa):SAT.remove()}
+function ponerBase(id){if(!BASES[id])id='nada';if(base)base.remove();base=null;baseId=id;$('#base').value=id;const b=BASES[id];if(b[1])base=L.tileLayer(b[1],{maxZoom:22,opacity:+$('#baseOp').value,...b[2]}).addTo(mapa)}
 $('#base').innerHTML=Object.entries(BASES).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
-$('#base').onchange=e=>{ponerBase(e.target.value);CAPAS.filter(c=>c.datos||c.id=='cont').forEach(pintar);leyenda();enlazar()};$('#baseOp').oninput=e=>base&&base.setOpacity(+e.target.value);
+let claro=null;const tonos=()=>{const c=sobreFoto()||oscuro();if(c===claro)return;claro=c;$('#mapa').classList.toggle('foto',c);if(!listo)return;CAPAS.filter(c=>c.datos||c.id=='cont').forEach(pintar);leyenda()};
+$('#base').onchange=e=>{ponerBase(e.target.value);tonos();enlazar()};$('#baseOp').oninput=e=>{base&&base.setOpacity(+e.target.value);tonos()};
+$('#satOn').onchange=$('#satOp').oninput=()=>{ponerSat();tonos()};$('#satOn').addEventListener('change',()=>enlazar());$('#satOp').onchange=()=>enlazar();
+const oscuro=()=>document.documentElement.dataset.tema=='oscuro'&&!base;
+const ponerTema=t=>{document.documentElement.dataset.tema=t;$('#bTema').textContent=t=='oscuro'?'☀':'☾';$('#bTema').setAttribute('aria-label',t=='oscuro'?'Pasar a la versión clara':'Pasar a la versión oscura')};
+let tGuard;try{tGuard=localStorage.getItem('tema')}catch{}ponerTema(tGuard||(matchMedia('(prefers-color-scheme:dark)').matches?'oscuro':'claro'));
+$('#bTema').onclick=()=>{const t=document.documentElement.dataset.tema=='oscuro'?'claro':'oscuro';ponerTema(t);try{localStorage.setItem('tema',t)}catch{}tonos()};
 
 /* ---------- capas ---------- */
 const CAPAS=[];let nImp=0;
@@ -163,7 +173,7 @@ $$('[data-x]').forEach(b=>b.onclick=async()=>{const id=$('#xCapa').value,c=CAPAS
  if(x=='shp'){aviso('Armando el SHP…',0);try{if(!window.shpwrite)await guion('lib/shpwrite.js');const r=await shpwrite.zip({type:'FeatureCollection',features:limpio.flatMap(unParte).map(f=>({...f,properties:Object.fromEntries(Object.entries(f.properties).map(([k,v])=>[k.slice(0,10),typeof v=='string'?v.slice(0,250):v??'']))}))},{outputType:'blob',compression:'DEFLATE',types:{point:n,polygon:n,polyline:n}});baja(r,n+'_shp.zip');aviso('')}catch(e){console.error(e);aviso('No pude armar el SHP.')}}});
 
 /* ---------- enlace a la vista ---------- */
-let listo=false;function enlazar(){if(!listo)return;const c=mapa.getCenter(),on=CAPAS.filter(c=>c.on&&!c.propia).map(c=>c.id).join('.');history.replaceState(null,'',`#z=${mapa.getZoom()}/${c.lat.toFixed(5)}/${c.lng.toFixed(5)}&b=${baseId}&c=${on}&t=${$('#tema').value}&a=${[...activos].join('.')}${marcado&&marcado.properties?.anio&&marcado.id?'&m='+marcado.id:''}`)}
+function enlazar(){if(!listo)return;const c=mapa.getCenter(),on=CAPAS.filter(c=>c.on&&!c.propia).map(c=>c.id).join('.');history.replaceState(null,'',`#z=${mapa.getZoom()}/${c.lat.toFixed(5)}/${c.lng.toFixed(5)}&b=${baseId}&s=${satOn()?$('#satOp').value:0}&c=${on}&t=${$('#tema').value}&a=${[...activos].join('.')}${marcado&&marcado.properties?.anio&&marcado.id?'&m='+marcado.id:''}`)}
 $('#bLink').onclick=async()=>{enlazar();try{await navigator.clipboard.writeText(location.href);aviso('Enlace copiado.')}catch{prompt('Copiá el enlace',location.href)}};
 const pest=t=>{$$('#panel nav button').forEach(b=>b.classList.toggle('on',b.dataset.t==t));$$('.tab').forEach(s=>s.classList.toggle('on',s.id=='t-'+t))};$('#panel nav').onclick=e=>e.target.dataset.t&&pest(e.target.dataset.t);
 $('#bPanel').onclick=()=>{$('#panel').classList.toggle('off');mapa.invalidateSize({pan:false})};if(innerWidth<900)$('#panel').classList.add('off');
@@ -184,7 +194,7 @@ $('#bPanel').onclick=()=>{$('#panel').classList.toggle('off');mapa.invalidateSiz
  capa({id:'cam',nombre:'Caminos históricos',color:'#B26A00',on:false,datos:()=>cam.features,hacer:c=>gj(cam,c,{color:tono(c.color),weight:2,dashArray:'6 3'})});
  capa({id:'cont',nombre:'Límite del partido',color:'#1D221F',datos:()=>[],hacer:c=>gj(cont,c,{color:tono(c.color),weight:2,fill:false,dashArray:'10 4 2 4'})});CAPAS.at(-1).datos=null;
  if(H.has('c')){const s=H.get('c').split('.');CAPAS.forEach(c=>c.on=s.includes(c.id))}if(H.has('t')&&[...$('#tema').options].some(o=>o.value==H.get('t')))$('#tema').value=H.get('t');
- const tieneT=H.has('z');ponerBase(H.get('b')||'gris');CAPAS.forEach(pintar);orden();barras();
+ const tieneT=H.has('z');if(H.has('s')){const v=+H.get('s');$('#satOn').checked=v>0;if(v>0)$('#satOp').value=v}ponerSat();ponerBase(H.get('b')||'nada');tonos();CAPAS.forEach(pintar);orden();barras();
  mapa.invalidateSize();if(tieneT){const[z,a,b]=H.get('z').split('/').map(Number);if([z,a,b].every(isFinite))mapa.setView([a,b],z)}else mapa.fitBounds(CONT);
  rePintar();clip();aviso('');listo=true;if(H.has('m'))verPlano(H.get('m'),!tieneT);window.__listo=true
 })().catch(e=>{console.error(e);aviso('No pude cargar los datos: '+e.message,0)});

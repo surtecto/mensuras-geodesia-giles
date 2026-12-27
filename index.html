@@ -12,6 +12,7 @@
   <button id="bPanel" class="ico" aria-label="Mostrar u ocultar el panel">☰</button>
   <h1>Mensuras de Geodesia <span>San Andrés de Giles · partido 94</span></h1>
   <div class="buscar"><input id="q" type="search" placeholder="Plano, titular, calle, nomenclatura o partida" aria-label="Buscar" autocomplete="off"><div id="qr" role="listbox"></div></div>
+  <button id="bTema" class="ico"></button>
 </header>
 <main>
 <aside id="panel">
@@ -19,8 +20,9 @@
     <button data-t="capas" class="on">Capas</button><button data-t="mens">Mensuras</button><button data-t="herr">Herramientas</button><button data-t="anal">Análisis</button><button data-t="info">Método</button>
   </nav>
   <section id="t-capas" class="tab on">
-    <h2>Fondo</h2><select id="base" aria-label="Mapa de fondo"></select>
-    <label class="fila">Intensidad del fondo <input id="baseOp" type="range" min="0" max="1" step=".05" value="1"></label>
+    <h2>Fondo</h2><div class="fila"><label><input id="satOn" type="checkbox" checked> Imagen satelital</label><input id="satOp" type="range" min=".05" max="1" step=".05" value="1" aria-label="Opacidad de la imagen satelital"></div>
+    <label class="fila">Encima <select id="base"></select></label>
+    <label class="fila">Opacidad del mapa de encima <input id="baseOp" type="range" min="0" max="1" step=".05" value="1"></label>
     <h2>Capas <small>de arriba hacia abajo</small></h2><ul id="capas"></ul>
     <h2>Color de las mensuras</h2>
     <select id="tema" aria-label="Color de las mensuras"><option value="certeza">Certeza de la ubicación</option><option value="tipo">Objeto del plano</option><option value="prof">Profesional</option><option value="sup">Superficie</option><option value="div">Parcelas 2024 dentro de cada una</option></select>
