@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mensuras de Geodesia · San Andrés de Giles</title>
+<meta name="description" content="Mensuras de la Dirección de Geodesia (partido 94) reconstruidas y ubicadas sobre el parcelario 2024, año por año desde 1945.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="lib/leaflet/leaflet.css"><link rel="stylesheet" href="lib/leaflet-geoman.css"><link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <button id="bPanel" class="ico" aria-label="Mostrar u ocultar el panel">☰</button>
+  <h1>Mensuras de Geodesia <span>San Andrés de Giles · partido 94</span></h1>
+  <div class="buscar"><input id="q" type="search" placeholder="Plano, titular, calle, nomenclatura o partida" aria-label="Buscar" autocomplete="off"><div id="qr" role="listbox"></div></div>
+</header>
+<main>
+<aside id="panel">
+  <nav role="tablist">
+    <button data-t="capas" class="on">Capas</button><button data-t="mens">Mensuras</button><button data-t="herr">Herramientas</button><button data-t="anal">Análisis</button><button data-t="info">Método</button>
+  </nav>
+  <section id="t-capas" class="tab on">
+    <h2>Fondo</h2><select id="base" aria-label="Mapa de fondo"></select>
+    <label class="fila">Intensidad del fondo <input id="baseOp" type="range" min="0" max="1" step=".05" value="1"></label>
+    <h2>Capas <small>de arriba hacia abajo</small></h2><ul id="capas"></ul>
+    <h2>Color de las mensuras</h2>
+    <select id="tema" aria-label="Color de las mensuras"><option value="certeza">Certeza de la ubicación</option><option value="tipo">Objeto del plano</option><option value="prof">Profesional</option><option value="sup">Superficie</option><option value="div">Parcelas 2024 dentro de cada una</option></select>
+    <div id="ley"></div>
+    <h2>Agregar una capa propia</h2>
+    <button id="bImp">Abrir archivo (GeoJSON, KML, GPX o SHP en .zip)</button><input id="fImp" type="file" accept=".geojson,.json,.kml,.gpx,.zip" multiple hidden>
+    <details><summary>Servicio web (WMS o teselas XYZ)</summary><input id="wUrl" placeholder="https://… o {z}/{x}/{y}" aria-label="Dirección del servicio"><input id="wCapa" placeholder="Nombre de la capa (solo WMS)" aria-label="Capa WMS"><button id="bWms">Agregar servicio</button></details>
+  </section>
+  <section id="t-mens" class="tab">
+    <div class="filtros"><select id="fCert" aria-label="Certeza"><option value="">Toda certeza</option><option>firme</option><option>aproximada</option><option>sin ubicar</option></select><select id="fTipo" aria-label="Objeto"><option value="">Todo objeto</option></select><select id="fProf" aria-label="Profesional"><option value="">Todo profesional</option></select></div>
+    <p id="cuenta"></p><ol id="lista"></ol>
+  </section>
+  <section id="t-herr" class="tab">
+    <h2>Medir</h2><div class="bot"><button data-h="dist">Distancia</button><button data-h="area">Superficie</button><button data-h="rumbo">Rumbo y ángulo</button><button data-h="borrarMed">Borrar medidas</button></div>
+    <h2>Dibujar y editar</h2><div class="bot"><button data-h="Marker">Punto</button><button data-h="Line">Línea</button><button data-h="Polygon">Polígono</button><button data-h="Rectangle">Rectángulo</button><button data-h="Circle">Círculo</button><button data-h="Text">Texto</button><button data-h="editar">Mover vértices</button><button data-h="mover">Trasladar</button><button data-h="girar">Girar</button><button data-h="cortar">Cortar</button><button data-h="quitar">Borrar uno</button><button data-h="vaciar">Borrar todo</button></div>
+    <h2>Dibujar por lados y ángulos</h2><p class="nota">Un lado por renglón, como en el plano: rumbo y metros. Ej.: <code>N 45°06' E 212,90</code></p>
+    <textarea id="rumbos" rows="4" aria-label="Lados con rumbo y distancia" placeholder="N 45°06' E 212,90&#10;S 44°30' E 524,50"></textarea><button id="bRumbos">Dibujar desde el centro del mapa</button><p id="rumbosR" class="nota"></p>
+    <h2>Seleccionar y analizar</h2><div class="bot"><button data-h="selRect">Con un rectángulo</button><button data-h="selPoly">Con un polígono</button><button id="bBuf">Área de influencia</button><input id="bufM" type="number" value="500" min="1" aria-label="Metros"> m</div><p class="nota">El área de influencia se traza alrededor de la última mensura, parcela o dibujo marcado.</p><div id="selR"></div>
+    <h2>Comparar</h2><div class="bot"><button id="bCort">Cortina 1945 / 2024</button></div>
+    <h2>Ir a una coordenada</h2><div class="fila"><input id="irC" placeholder="-34,4445 -59,4456 o 5550700 6188900" aria-label="Coordenada"><button id="bIr">Ir</button></div>
+    <h2>Llevarse los datos</h2>
+    <label class="fila">Capa <select id="xCapa"></select></label>
+    <div class="bot"><button data-x="geojson">GeoJSON</button><button data-x="kml">KML</button><button data-x="shp">SHP</button><button data-x="csv">CSV</button></div>
+    <h2>Mapa</h2><div class="bot"><button id="bPrint">Imprimir o PDF</button><button id="bLink">Copiar enlace a esta vista</button><button id="bGrid">Grilla POSGAR</button><button id="bFull">Pantalla completa</button><button id="bGps">Mi ubicación</button></div>
+  </section>
+  <section id="t-anal" class="tab"><div id="stats"></div></section>
+  <section id="t-info" class="tab" lang="es">
+    <h2>Qué es</h2><p>Cada plano de mensura que guarda Geodesia se volvió a dibujar con sus propios lados y ángulos y se ubicó sobre el parcelario 2024. Por ahora está cargado 1945.</p>
+    <h2>Cómo se ubicó cada una</h2><ol><li>Se leyeron en el plano los lados, los ángulos, las superficies, los linderos y los sellos.</li><li>Con esas medidas se armó el polígono y se comparó su superficie con la escrita.</li><li>Se buscó el lugar por la nomenclatura del sello de Catastro, por la partida (la vieja Guía de Contribución sigue siendo la partida actual), por la esquina, por un plano vecino o por la forma.</li><li>Se lo giró y trasladó, sin deformarlo, hasta calzar con los límites actuales.</li></ol>
+    <h2>Qué quiere decir la certeza</h2><dl><dt>Firme</dt><dd>Hay un dato que identifica el lugar o una forma inconfundible, y los bordes caen sobre límites actuales con una diferencia mediana de hasta 1,15 % del tamaño del campo (o 0,70 m en los lotes chicos).</dd><dt>Aproximada</dt><dd>El lugar es el correcto o muy probable, pero los límites actuales cambiaron o el calce es más flojo.</dd><dt>Sin ubicar</dt><dd>El plano no trae con qué ubicarla sin suponer. Figura en la lista con sus datos, sin polígono.</dd></dl>
+    <h2>Límites</h2><p>La diferencia mide contra el parcelario 2024, no contra mojones. No reemplaza una mensura ni un informe catastral. Los titulares son los que figuran en planos de 1945 y no los actuales.</p>
+    <h2>Fuentes</h2><p>Planos: Dirección de Geodesia de la Provincia de Buenos Aires. Parcelario 2024: Consulta COU, Municipalidad de San Andrés de Giles. Catastro c. 1938 y mensuras 1825 a 1923: <a href="https://surtecto.github.io/atlas-mensuras-giles/" target="_blank" rel="noopener">Atlas de Mensuras de Giles</a>.</p><p>Juan Patricio Addesso · Surtectura</p>
+  </section>
+</aside>
+<div id="mapa"><div id="cortina" hidden><i></i></div><div id="aviso" role="status"></div></div>
+<aside id="ficha" hidden></aside>
+</main>
+<footer>
+  <div id="linea"><button id="play" class="ico" aria-label="Recorrer los años">▶</button><div id="barras"></div></div>
+  <div id="coord"></div>
+</footer>
+<section id="tabla" hidden><header><b id="tablaT">Tabla</b><button id="tablaX" class="ico" aria-label="Cerrar">✕</button></header><div></div></section>
+<dialog id="visor"><header><b></b><span><button data-v="menos" class="ico" aria-label="Alejar">−</button><button data-v="mas" class="ico" aria-label="Acercar">+</button><button data-v="giro" class="ico" aria-label="Girar">⟳</button><button data-v="x" class="ico" aria-label="Cerrar">✕</button></span></header><div class="lienzo"><img alt=""></div></dialog>
+<script src="lib/leaflet/leaflet.js"></script><script src="lib/leaflet-geoman.min.js"></script><script src="lib/turf.min.js"></script><script src="lib/proj4.js"></script><script src="lib/togeojson.umd.js"></script>
+<script src="app.js"></script>
+</body></html>

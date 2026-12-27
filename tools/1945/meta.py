@@ -1,0 +1,60 @@
+# n: fecha en el plano, año, titular, profesional, objeto, lugar, sup total m2 (s/mensura o la que da el plano), nota sup, partidas, nomencl. sello
+JG='Ing. Julio César Juanilla Gogna'; CA='Agrim. Oscar V. Caminos'; CT='Ing. Victorio M. Cataldi (Vialidad Nacional)'
+M={}
+def m(n,f,a,t,p,o,l,s,pd=[],nm='',cam='',obs=''): M[n]=dict(n=n,fecha=f,anio_plano=a,titular=t,profesional=p,objeto=o,lugar=l,sup_m2=s,partidas_1945=pd,nomencla_1945=nm,tipo=cam,obs=obs)
+V='Afectación vial';D='División';O='Otra'
+m(1,'11 nov. 1944',1944,'Juan José de Villanueva y Goñi','Ing. Ángel C. Gómez','Mensura del camino y de la fracción A que se desmembran','Campo San Antonio, lote C; sobre el arroyo de Giles',62491.92,cam=V,obs='Rotulado 94-1-46 pero archivado en 1945. Se dibuja solo lo que se desmembra (camino y fracción A); el título total es de 425 ha 22 a 50 ca.')
+m(2,'28 dic. 1944',1944,'Anastacio Ladislao Cuello y Veloz','No identificado (firma)','Mensura de campo, con la parte vendida a Zenón Videla','Cuartel 9º, camino a Tuyutí',111842,cam=O)
+m(4,'mar. 1945',1945,'Rosa Rosso de Civerra',CT,'Mensura de afectación vial, Ruta 8 (antes 9)','Tramo A° de la Cruz a San Antonio de Areco',745558.70,cam=V)
+m(5,'mar. 1945',1945,'Sucesión Victorino Althaparro',CA,'División de campo en tres lotes iguales','Rural, contra el Ferrocarril Central Argentino',2500436.27,cam=D)
+m(6,'mar. 1944',1944,'José Agustín Chanvillard','Dirección de Vialidad de la Provincia','Mensura de afectación vial, Ruta 193','Cuartel 3º; tramo San Andrés de Giles a Tte. Gral. Uriburu',2419209,cam=V)
+m(7,'mar. y jun. 1945',1945,'Félix Laureano Jaime Pineda','Ing. Roberto Castello','División de campo en fracciones I y II','Estancia San Felipe',5283726.48,cam=D)
+m(8,'sin fecha de plano (patente 1945)',None,'Virginia Anastasia Ambrune de Alvis y Luisa Virginia Alvis y Ambrune',JG,'División en 5 lotes','Esquina NO de Saavedra y Chacabuco',1662.84,cam=D)
+m(9,'sin fecha de plano (patente 1945)',None,'Virginia Anastasia Ambrune de Alvis y Luisa Virginia Alvis y Ambrune',JG,'División en 3 lotes','Esquina SO de Manuel Quintana y Chacabuco',789.60,cam=D)
+m(10,'sin fecha de plano (patente 1945)',None,'Virginia Anastasia Ambrune de Alvis',JG,'División en 2 lotes','Esquina SO de Saavedra y Maipú',605.33,cam=D)
+m(11,'sin fecha de plano (patente 1945)',None,'Virginia Anastasia Ambrune de Alvis y Luisa Virginia Alvis y Ambrune',JG,'División en 2 lotes','Esquina NO de Carlos Pellegrini y Maipú',433.70,cam=D)
+m(12,'sin fecha de plano (patente 1945)',None,'Virginia Anastasia Ambrune de Alvis y Luisa Virginia Alvis y Ambrune',JG,'División en 3 lotes','Esquina NE de Maipú e Hidalgo (antes Ituzaingó), frente a la plaza Cutillas',605.44,cam=D)
+m(13,'28 abr. 1945',1945,'Emilio Gibaja y Cía.','Ing. Máximo E. Mantel','Mensura de la fracción afectada por la Ruta 7','Cuartel 4º; tramo San Andrés de Giles a Carmen de Areco',2890422.92,cam=V)
+m(14,'abr. 1945',1945,'Luciano Mateo Quevedo',CA,'División en 3 lotes','Cuartel 12',111785,cam=D)
+m(15,'sin fecha de plano (patente 1945)',None,'Antonio Briatore',JG,'División en 2 lotes','Esquina NO de Sarmiento e Italia',1173.08,cam=D)
+m(16,'sin fecha de plano (patente 1945)',None,'Antonio Briatore',JG,'División en 2 lotes iguales','Cuartel 1º, contra un camino existente y un camino proyectado',66525.25,cam=D)
+m(17,'may. 1945',1945,'Miguel Kenny','Ing. Ángel C. Gómez','Subdivisión del lote 3','Cuartel 6º',172512.94,[885],cam=D)
+m(18,'may. 1945',1945,'Juana Rosa Benítez de Iriarte',CA,'División en 2 lotes','Entre José Pichetto y Etcheverry, a 29 m de Nicolás Méndez',932.82,[4241],cam=D)
+m(19,'may. 1945',1945,'Catalina Ana Bird y Gibney de Moran',CA,'Subdivisión del lote A','Cuartel 11',171261.16,[1155],cam=D)
+m(20,'sin fecha de plano (patente 1945; sello de Catastro 22 abr. 1947)',None,'José Borgognone',JG,'División de los lotes B, 2 y otro sin nomenclatura, en 11 lotes','Cuartel 7º (antes 5º)',626471.52,[4226,3369],'Circ. VIII Parc. 713, 714 y 715',D)
+m(21,'jun. 1945',1945,'Sucesión Juan Pedro Chotro y Hasquet',CA,'Subdivisión en fracciones I y II','Rural, sobre el camino de San Andrés de Giles a Pilar',2155677.69,[482,480,4148],cam=D)
+m(22,'jun. 1945',1945,'Paula Casas y Córdova',CA,'Subdivisión de la fracción B del lote 3a','Rural',43058.5,[],'Circ. XI Parc. 1272a y 1273a',D)
+m(23,'may. 1945',1945,'María Dorotea y Lucía Sosa y Saravi, en condominio con José Manuel Méndez y Álvarez',CA,'Subdivisión del lote en 3','Esquina NE de San Martín e Hidalgo',640.385,cam=D)
+m(26,'10 mar. 1945',1945,'María Angélica, María Elena y Laura Blanca Guevara y Pichetto','Guillermo G. Dodds','División de campo en 4 lotes','Rural, al NE del pueblo, sobre el camino pavimentado a Luján',5474541,[],'Circ. II Parc. 83a, 84a, 84b y 84c',D)
+m(27,'sin fecha de plano (patente 1945)',None,'Virginia Anastasia Ambrune de Alvis y Luisa Virginia Alvis y Ambrune',JG,'División en 2 lotes','San Martín entre Sarmiento y Moreno, junto a la Intendencia',976.7162,[1874],cam=D)
+m(28,'22 jul. 1945',1945,'María Russell de Dunne y Dionisio Dunne','Guillermo G. Dodds','División del lote 1 de la fracción B','Rural, con salida al camino a Carmen de Areco',323520,[562],'Parc. 1144a y 1144b',D)
+m(30,'ago. 1945',1945,'Anastasia Úrsula Casado de Casado',CA,'División en fracciones A y B, con zona de vía','Rural, junto a la estación Tuyutí',1481440,[],'Circ. X Parc. 1215a y 1216a',D)
+m(31,'ago. 1945',1945,'Ana Isabel Murphy y Morgan',CA,'División en fracciones A y B','Rural',3840242.8,[],'Circ. XIV Parc. 1848a y 1859a',D)
+m(32,'ago. 1945',1945,'Juan Ramón, Domingo Manuel, Edelmira Isabel y Ana Josefa Suárez y Cervatte',CA,'Plano de conjunto de la servidumbre de tránsito','Cuartel 9º, sobre el camino de Giles a Suipacha',None,cam=O,obs='El plano no da superficie total del conjunto; la dibujada sale de la suma de sus lotes.')
+m(33,'ago. 1945',1945,'Nicolás Di Paolo',CA,'Subdivisión en 2 lotes','Esquina SE de Moreno y Lavalle',2716.951,[2293,2294],'Circ. I Secc. A Mz. 61 Parc. 1a y 2a',D)
+m(34,'sin fecha de plano (sello de Catastro 14 set. 1945)',1945,'Familia Fernández (María Fernández de Campos y otros)',JG,'Mensura de terreno en posesión treintañal','Maipú entre Urquiza y Rawson',520.83,[3314],'Circ. I Secc. B Mz. 144 Parc. 5a',O)
+m(35,'abr. 1945',1945,'María Ambrune de Robiano',CA,'División en 8 lotes','Camino a San Andrés de Giles y camino vecinal a Ruiz',25960.9,[],'Circ. IX Parc. 927a a 927h',D)
+m(36,'sin fecha de plano (sello de Catastro 6 oct. 1945)',1945,'José Sile',JG,'División de una manzana en 7 lotes','Manzana de Urquiza, B. de Irigoyen, Rawson y Francia',6910.48,[1628],'Circ. I Secc. B Mz. 139 Parc. 1 a 7',D)
+m(37,'ago. 1945',1945,'Isidora Lucero y Ocampo',CA,'Subdivisión del lote 2','Cuartel 5º',59746.4,[960],'Circ. IX Parc. 941c y 941d',D)
+m(38,'set. 1942',1942,'Juan Balda',CA,'Mensura de propiedad prescripta','Esquina SO de Carlos Pellegrini y Gral. Lavalle',1739.05,[],'Circ. I Secc. B Mz. 123 Parc. 4',O)
+m(39,'set. 1945',1945,'Francisco Behety','Agrim. Mario A. Sackmann','División de campo en lotes A y B','Cuartel 4º, junto a la estación Espora',2530650,[1223,1224],'Circ. XVI Parc. 2049a y 2050a',D)
+m(40,'oct. 1945',1945,'José Manuel Méndez y Álvarez',CT,'Mensura de afectación vial, Ruta 7','Tramo San Andrés de Giles a Carmen de Areco',742838,[],'Circ. V Parc. 458a',V,obs='El plano incluye un segundo título de 836 ha 18 a 25 ca del que solo se dibuja la franja afectada. Consulta COU lo tiene como Circ. X; el sello dice V.')
+m(41,'mar. 1946',1946,'Alfonso y Miguel Mosca',CT,'Mensura de afectación vial, Ruta 7','Cuartel 8º; tramo San Andrés de Giles a Luján',277896.95,[2],'Circ. IX Parc. 1042a',V)
+m(43,'jun. 1944',1944,'Carlos Cavanna y Luis Eugenio Bisi',CT,'Mensura de afectación vial y división, Ruta 7','Tramo San Andrés de Giles a Carmen de Areco',None,[],'Circ. II Parc. 179r, s, x, y',V,obs='Las parcelas que el sello numera 179 son hoy la 200: la 179 actual quedó del otro lado de la ruta.')
+m(44,'may. 1946',1946,'José Rossi',CT,'Mensura de afectación vial, Ruta 7','Cuartel 8º; tramo San Andrés de Giles a Luján',174018.05,[688],'Circ. IX Parc. 1041a',V)
+m(45,'nov. 1945',1945,'Andrés José Juan Bonetti',CA,'División en 2 lotes','Esquina NO de San Martín y Carlos Pellegrini',886.295,[2368],'Circ. I Secc. B Mz. 105 Parc. 6 y 7',D)
+m(46,'sin fecha de plano (sello de Catastro 21 dic. 1945)',1945,'Familia Vanini y Ciapessoni','Agrim. José M. Cerdá','Mensura de afectación vial y división en 5 fracciones','Cuartel 1º; Ruta 7',612781.21,[1785],'Circ. II Parc. 124a a 124d',V)
+m(47,'28 nov. 1945',1945,'Nicolás Pablo Santiago Buzetti',CA,'División en 2 lotes','Avellaneda entre Chacabuco y España',1687.86,[2032],'Circ. I Secc. A Mz. 98',D)
+m(48,'28 nov. 1945',1945,'José Petit',CA,'Subdivisión en fracciones','Ruta 7 y camino de Mercedes a San Antonio de Areco',810193,[4494,4495],'Circ. II Parc. 179c, f, g, k, l, o, p, q, v, w',D)
+m(49,'28 nov. 1945',1945,'Lorenzo García Mateos',CA,'Subdivisión en fracciones 33 a 50','Cuartel 1º; entre el ferrocarril y el arroyo de Giles',1373453,[4756,4499],'Circ. II Parc. 118f a 118v',D)
+m(50,'7 dic. 1945',1945,'Fortunato Isidoro Cufré',CA,'Unificación de títulos en un solo polígono','Rural',503551.15,[435,440,448,449],'Circ. XII Parc. 1594 y sig.',O)
+m(51,'8 dic. 1945',1945,'María de la Natividad Monsalvo Galeano de Cufré',CA,'Mensura','Rural',59721.25,[453],'Circ. XII Parc. 1598',O)
+m(52,'dic. 1945',1945,'Domingo Fortunato Díaz y Quiroga',CT,'Mensura de afectación vial, Ruta 7','Cuartel 8º; tramo Luján a San Andrés de Giles',45410.5,[],'Circ. IX Parc. 1054a',V)
+m(54,'15 feb. 1946',1946,'Mateo Ildefonso O\'Donnell y Kelly','Ing. Máximo E. Mantel','Mensura de afectación vial, Ruta 7','Tramo San Andrés de Giles a Carmen de Areco',659844,[],'Circ. VII Parc. 659a y 659b',V)
+# cómo se ubicó
+U={**{k:'Nomenclatura catastral sellada en el plano' for k in (20,22,26,28,30,31,33,34,35,36,38,39,40,41,43,45,46,47,48,49,52,54,37)},**{k:'Partida (Guía de Contribución) escrita en el plano, igual a la partida actual' for k in (17,18,19,21,27,50)},
+**{k:'Esquina y calles nombradas en el plano' for k in (8,9,10,11,12,15,23)},
+1:'Vínculo con el plano 94-7-1945: el lado HA sigue su lindero con Pineda',44:'Vínculo con el plano 94-41-1945: comparten el lado de 678,11 m',51:'Vínculo con el plano 94-50-1945, que la dibuja como lindera',
+2:'Forma y medidas, y el lindero de enfrente (Juan R. Suárez), que aparece en el plano 94-32-1945',32:'Forma y medidas de los 14 lotes, que siguen siendo parcelas',4:'Forma y medidas sobre la traza de la Ruta 8',5:'Forma y medidas, con el ferrocarril al sur y el arroyo al este',6:'Forma y medidas, con la Ruta 193 cruzando el campo',7:'Forma y medidas, con el arroyo de Giles al este',13:'Forma y medidas, con la Ruta 7 cruzando el campo'}
+SIN={14:'El plano da cuartel, medidas y linderos, pero ni partida ni nomenclatura. Hay varios lugares del partido con un rectángulo casi igual y ninguno se confirma por linderos.',
+16:'El plano da linderos (Pichetto, Dandolo, Fernández, Vialidad), pero ni partida ni nomenclatura. La mejor coincidencia de forma cae donde hoy no hay camino, así que no la acepté.'}
