@@ -2,15 +2,20 @@
 
 SIG web de las mensuras de la Dirección de Geodesia de la Provincia de Buenos Aires para el partido 94, año por año desde 1945, sobre el parcelario completo de 2024.
 
-**Cargado hasta ahora: 1945.** 48 planos: 36 con ubicación firme, 10 aproximada y 2 sin ubicar (94-14-1945 y 94-16-1945). Faltan en la carpeta de origen los números 3, 24, 25, 29, 42 y 53.
+**Cargado hasta ahora: 1945 y 1946.**
+
+| Año | Planos | Firmes | Aproximadas | Sin ubicar | Números que faltan en la carpeta de origen |
+|---|---|---|---|---|---|
+| 1945 | 48 | 36 | 10 | 2 (14 y 16) | 3, 24, 25, 29, 42 y 53 |
+| 1946 | 83 | 55 | 27 | 1 (84) | 1, 16, 28, 29, 35, 58 y 87 |
 
 ## Método
 
 1. Se leen en cada plano los lados, los ángulos, las superficies, los linderos y los sellos.
 2. Con esas medidas se arma el polígono por mínimos cuadrados y se compara su superficie con la escrita.
 3. Se busca el lugar por la nomenclatura sellada, la partida (la Guía de Contribución de 1945 sigue siendo el número de partida actual), la esquina, un plano vecino o la forma.
-4. Se gira y traslada el polígono, sin deformarlo, a la posición en que más lados caen sobre límites de 2024 con la misma dirección (`refit.py`). En las rutas pesa el borde interior de la franja, que es el límite actual. Los planos vecinos se atan entre sí (43 con 48, 44 con 41, 51 con 50).
-5. Se llevan lados y vértices a los de las parcelas 2024 (`ajuste.py`, `final.py`). Donde hoy no hay límite se conserva la forma del plano. `coincide_pct` es la parte del perímetro que queda a menos de 1 m de un límite de 2024 y `mov_max_m` el mayor corrimiento de un vértice.
+4. Se gira y traslada el polígono, sin deformarlo, a la posición en que más lados caen sobre límites de 2024 con la misma dirección (`refit.py`). En las rutas pesa el borde interior de la franja, que es el límite actual. Los planos vecinos se atan entre sí (en 1945, 43 con 48, 44 con 41 y 51 con 50; en 1946, por ejemplo, 36 con 37, 38 con 39 y 86 con 7).
+5. Se llevan lados y vértices a los de las parcelas 2024 (`ajuste.py`). Donde hoy no hay límite se conserva la forma del plano. `coincide_pct` es la parte del perímetro que queda a menos de 1 m de un límite de 2024 y `mov_max_m` el mayor corrimiento de un vértice.
 6. Toda superficie extraída o reservada para rutas, vías y calles se dibuja como parte propia. Control: perímetro menos lotes tiene que dar esas franjas.
 
 | Certeza | Qué quiere decir |
@@ -19,22 +24,23 @@ SIG web de las mensuras de la Dirección de Geodesia de la Provincia de Buenos A
 | aproximada | El lugar es el correcto o muy probable, pero el calce es más flojo o los límites cambiaron |
 | sin ubicar | El plano no trae con qué ubicarlo sin suponer. Va en la lista, sin geometría |
 
-No reemplaza una mensura ni un informe catastral. Los titulares son los que figuran en los planos de 1945.
+No reemplaza una mensura ni un informe catastral. Los titulares son los que figuran en los planos de cada año.
 
 ## Datos
 
-- `data/1945/mensuras.geojson`: perímetros. `lotes.geojson`: partes y franjas afectadas. `medidas.geojson`: los mismos polígonos según las medidas del plano, sin ajustar. `planos.json`: ficha de los 48, incluidos los que no tienen ubicación. Todo en WGS84.
+- `data/AAAA/mensuras.geojson`: perímetros. `lotes.geojson`: partes y franjas afectadas. `medidas.geojson`: los mismos polígonos según las medidas del plano, sin ajustar. `planos.json`: ficha de todos, incluidos los que no tienen ubicación. Todo en WGS84.
 - `data/base/`: parcelas 2024 (comprimidas), límite, catastro urbano c. 1938, caminos y mensuras 1825 a 1923.
-- `planos/1945/`: imagen de cada plano.
-- `tools/1945/`: medidas transcriptas (`d1.py` a `d5.py`), atributos (`meta.py`) y cálculo. Son los scripts de trabajo, con rutas de la máquina donde se corrieron.
+- `planos/AAAA/`: imagen de cada plano.
+- `tools/comun/`: scripts que sirven para cualquier año. `tools/1946/`: medidas transcriptas, datos puestos a mano y dudas de 1946. `tools/1945/`: los scripts de la primera prueba. Llevan las rutas de la máquina donde se corrieron.
 
 ## Cómo se suma un año
 
-1. Crear `data/AAAA/` con `mensuras.geojson`, `lotes.geojson`, `medidas.geojson` y `planos.json`, con los mismos campos que 1945.
-2. Poner las imágenes en `planos/AAAA/`.
-3. Agregar en `data/anios.json` la línea `{"anio": AAAA, "carpeta": "AAAA", "planos": N, "faltan": []}`.
+1. Bajar los planos (`bajar.py`) y transcribir de cada uno lados, ángulos, superficies y sellos en el formato de `leer.py`. `revisa.py` controla que cierren con sus propios números.
+2. `ubicar.py AAAA` busca las parcelas por nomenclatura y partida y calza cada plano. Lo que queda mal se resuelve en `a_mano.json` (esquina, lindero, plano vecino), mirando los mapas de `mapa.py`, `zona.py` y `juntos.py`.
+3. `cerrar.py AAAA` lleva los límites a los de 2024 y mide la coincidencia.
+4. `publicar.py AAAA` escribe `data/AAAA/`, `planos/AAAA/` y la línea de `data/anios.json`. Las dudas y los sin ubicar salen de `dudasAAAA.json`.
 
-La línea de tiempo, los filtros y el análisis lo toman solos.
+La línea de tiempo, los filtros y el análisis de la web lo toman solos.
 
 ## Uso local
 

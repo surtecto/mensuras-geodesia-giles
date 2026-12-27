@@ -1,0 +1,262 @@
+{
+"3": {
+"en": "ci=='X' and r in [1157,1158,1159]",
+"mueve": 90,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"8": {
+"en": "ci=='XII' and r==1536",
+"con": "4 (1536)",
+"mueve": 40,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"14": {
+"en": "ci=='I' and se=='A' and mz=='35' and pa in ['1d','9','8c','8b','1c']",
+"mueve": 8,
+"por": "Esquina y calles nombradas en el plano, y partida actual",
+"dr": 16
+},
+"15": {
+"en": "ci=='XII' and r==1609",
+"mueve": 90,
+"dr": 40,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"22": {
+"en": "ci=='IX' and r==945",
+"mueve": 60,
+"dr": 40,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"24": {
+"en": "ci=='I' and se=='C' and mz=='265' and pa in ['1b','1c','11']",
+"mueve": 4,
+"por": "Nomenclatura catastral sellada en el plano",
+"corre": [
+3.5,
+11
+],
+"dr": 16
+},
+"26": {
+"en": "ci=='I' and se=='C' and mz in ['225','226','227','228','231','232','233','234','239','240']",
+"mueve": 30,
+"por": "Nomenclatura catastral sellada en el plano",
+"dr": 16
+},
+"33": {
+"en": "ci=='VII' and pa=='654g'",
+"mueve": 120,
+"dr": 8,
+"por": "Forma y medidas dentro del campo de la nomenclatura sellada (parcela 654)"
+},
+"38": {
+"lado": [
+"B",
+"A",
+39,
+"A",
+"B"
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-39-1946: comparten el lindero sur de la ruta"
+},
+"44": {
+"en": "ci=='II' and pa=='90'",
+"mueve": 60,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"55": {
+"en": "ci=='I' and se=='D' and qt=='3' and mz=='' and pa=='10'",
+"mueve": 40,
+"dr": 20,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"59": {
+"en": "ci=='I' and se=='C' and ((mz=='271' and pa in ['3a','4a','5a','6a','7','8a','9','10a','11a']) or (mz=='283' and r<11))",
+"mueve": 15,
+"por": "Nomenclatura catastral sellada en el plano",
+"dr": 16
+},
+"60": {
+"en": "ci=='IV' and r==312",
+"mueve": 350,
+"por": "Partida (Guía de Contribución) escrita en el plano, igual a la partida actual"
+},
+"62": {
+"lado": [
+"F",
+"G",
+44,
+"A",
+"E"
+],
+"mueve": 12,
+"dr": 2,
+"por": "Vínculo con el plano 94-44-1946: comparten el cruce del camino"
+},
+"65": {
+"lado": [
+"A",
+"B",
+0,
+[
+5552325.7,
+6187112.5
+],
+[
+5552353.6,
+6187188.6
+]
+],
+"mueve": 0,
+"por": "Nomenclatura catastral sellada en el plano (hoy parcela 7, junto a la 13b)"
+},
+"68": {
+"lado": [
+"F",
+"E",
+69,
+"F",
+"E"
+],
+"mueve": 3,
+"dr": 1,
+"por": "Partida actual, y vínculo con el plano 94-69-1946"
+},
+"69": {
+"en": "ci=='IX' and pa in ['1001e','1001f']",
+"mueve": 50,
+"por": "Partida (Guía de Contribución) escrita en el plano, igual a la partida actual"
+},
+"70": {
+"en": "ci=='VI' and pa in ['592b','592c']",
+"mueve": 900,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"75": {
+"lado": [
+"D",
+"A",
+0,
+[
+5548173,
+6190101
+],
+[
+5548813,
+6190024
+]
+],
+"mueve": 8,
+"dr": 2,
+"por": "Nomenclatura catastral sellada en el plano; límite con la 118a, línea del ferrocarril y borde actual del camino"
+},
+"67": {
+"lado": [
+"B",
+"C",
+65,
+"D",
+"C"
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-65-1946: es el fondo de ese terreno"
+},
+"23": {
+"en": "ci=='VIII' and pa=='879'",
+"corre": [
+50,
+-80
+],
+"mueve": 120,
+"dr": 14,
+"por": "Forma y medidas entre la Ruta 7 y el ferrocarril, junto a las parcelas 879 y 881"
+},
+"30": {
+"en": "ci=='IX' and pa in ['837','854','826','843']",
+"mueve": 60,
+"dr": 8,
+"por": "Nomenclatura vecina (956 sigue a la 955), límite con Luján, forma y medidas"
+},
+"73": {
+"lado": [
+"B",
+"C",
+74,
+"A",
+"H"
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-74-1946: comparten el lado de 49,69 m"
+},
+"10": {
+"lado": [
+"C",
+"B",
+70,
+"F",
+"G"
+],
+"mueve": 5,
+"dr": 2,
+"por": "Vínculo con el plano 94-70-1946: es la continuación de la franja hacia el norte"
+},
+"86": {
+"lado": [
+"V",
+"M",
+7,
+"J",
+"F"
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-7-1946: comparten el lado de 626,50 m"
+},
+"13": {
+"lado": [
+"B",
+"F",
+0,
+[
+5555564.6,
+6207544.4
+],
+[
+5555778.2,
+6207283.5
+]
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-54-1945 (Mateo O'Donnell), lindero por el que sigue la ruta"
+},
+"36": {
+"lado": [
+"G",
+"H",
+37,
+"G",
+"H"
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-37-1946: es la franja que ese plano deja entre los lotes 4A y 4B"
+},
+"74": {
+"lado": [
+"F",
+"H",
+0,
+[
+5549190,
+6190203
+],
+[
+5548969,
+6189952
+]
+],
+"mueve": 8,
+"dr": 2,
+"por": "Nomenclatura catastral sellada en el plano; esquina con la 118be y límite con las parcelas 97"
+}
+}
