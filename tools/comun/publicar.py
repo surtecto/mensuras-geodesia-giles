@@ -28,7 +28,8 @@ for n in sorted(D):
     base=dict(id=f'94-{n}-{y}',anio=int(y),**a,drive='https://drive.google.com/file/d/'+cad[f'94-{n}-{y}']['g']+'/view',imagen=fn,img_w=w,img_h=h)
     if str(n) in Q['sin'] or n not in AJ:
         base.update(certeza='sin ubicar',motivo=Q['sin'][str(n)],lotes=sum(p[0]=='lote' for p in q['polys'])); pl.append(base); continue
-    J=AJ[n]; P=[(*tipo(t,l),g,s) for t,l,g,s in J['P'] if t!='contexto']; RG=[(*tipo(t,l),g) for t,l,g,s in U[n][0]['P'] if t!='contexto']
+    J=AJ[n]; JP=J['P'] if len(J['P'])!=len(U[n][0]['P']) else [p if p[2].area>.2*r[2].area else (*p[:2],r[2],p[3]) for p,r in zip(J['P'],U[n][0]['P'])] # una parte minima que el ajuste aplasta queda como en el plano
+    P=[(*tipo(t,l),g,s) for t,l,g,s in JP if t!='contexto']; RG=[(*tipo(t,l),g) for t,l,g,s in U[n][0]['P'] if t!='contexto']
     o=unary_union([g.buffer(0) for t,l,g,s in P if t=='perimetro']); size=math.sqrt(o.area); cert='firme' if max(J['coinc_tol'],J['cper2'])>=.55 and str(n) not in Q['cert'] else 'aproximada'; m=U[n][0]['metodo']; inter=[]
     for z in G.iloc[SI.query(o,predicate='intersects')].itertuples():
         A=z.geometry.intersection(o).area

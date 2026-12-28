@@ -2,12 +2,13 @@
 
 SIG web de las mensuras de la Dirección de Geodesia de la Provincia de Buenos Aires para el partido 94, año por año desde 1945, sobre el parcelario completo de 2024.
 
-**Cargado hasta ahora: 1945 y 1946.**
+**Cargado hasta ahora: 1945 a 1947.**
 
 | Año | Planos | Firmes | Aproximadas | Sin ubicar | Números que faltan en la carpeta de origen |
 |---|---|---|---|---|---|
 | 1945 | 48 | 36 | 10 | 2 (14 y 16) | 3, 24, 25, 29, 42 y 53 |
 | 1946 | 83 | 55 | 27 | 1 (84) | 1, 16, 28, 29, 35, 58 y 87 |
+| 1947 | 60 | 52 | 8 | 0 | 11, 29, 39, 41, 54 y 60 |
 
 ## Método
 
@@ -31,7 +32,7 @@ No reemplaza una mensura ni un informe catastral. Los titulares son los que figu
 - `data/AAAA/mensuras.geojson`: perímetros. `lotes.geojson`: partes y franjas afectadas. `medidas.geojson`: los mismos polígonos según las medidas del plano, sin ajustar. `planos.json`: ficha de todos, incluidos los que no tienen ubicación. Todo en WGS84.
 - `data/base/`: parcelas 2024 (comprimidas), límite, catastro urbano c. 1938, caminos y mensuras 1825 a 1923.
 - `planos/AAAA/`: imagen de cada plano.
-- `tools/comun/`: scripts que sirven para cualquier año. `tools/1946/`: medidas transcriptas, datos puestos a mano y dudas de 1946. `tools/1945/`: los scripts de la primera prueba. Llevan las rutas de la máquina donde se corrieron.
+- `tools/comun/`: scripts que sirven para cualquier año. `tools/1946/`, `tools/1947/` y siguientes: medidas transcriptas, datos puestos a mano y dudas de cada año. `tools/1945/`: los scripts de la primera prueba. Llevan las rutas de la máquina donde se corrieron.
 
 ## Cómo se suma un año
 

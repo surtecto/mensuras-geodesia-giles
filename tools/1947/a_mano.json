@@ -1,0 +1,176 @@
+{
+"22": {
+"en": "ci=='I' and se=='B' and mz in ['155','156','194','195','172a','173a','174a']",
+"mueve": 30,
+"dr": 16,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"26": {
+"en": "ci=='VI' and r>=642 and r<=667",
+"mueve": 150,
+"dr": 12,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"27": {
+"en": "ci=='I' and se=='B' and mz=='144' and pa=='5'",
+"mueve": 4,
+"dr": 16,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"28": {
+"en": "ci=='I' and se=='A' and mz=='30' and pa in ['10a','10']",
+"mueve": 6,
+"dr": 16,
+"por": "Nomenclatura sellada en el plano y distancias a Sarmiento y Saavedra"
+},
+"31": {
+"en": "ci=='I' and se=='A' and mz=='30' and pa in ['10a','10']",
+"mueve": 6,
+"dr": 16,
+"por": "Nomenclatura sellada en el plano y distancias a Sarmiento y Saavedra"
+},
+"47": {
+"en": "ci=='III' and r==252",
+"mueve": 40,
+"dr": 12,
+"por": "Nomenclatura catastral sellada en el plano"
+},
+"12": {
+"lado": [
+"H",
+"D",
+0,
+[
+5539924.798,
+6187715.44
+],
+[
+5540325.898,
+6188129.537
+]
+],
+"mueve": 3,
+"por": "Subdivide el lote 2 del plano 94-80-1946"
+},
+"36": {
+"lado": [
+"K",
+"L",
+0,
+[
+5530718.587,
+6189564.971
+],
+[
+5529799.379,
+6190443.495
+]
+],
+"mueve": 0,
+"por": "Copia del plano 94-78-1946"
+},
+"5": {
+"lado": [
+"E",
+"F",
+40,
+"a0",
+"f0"
+],
+"mueve": 0,
+"por": "Es el campo que divide el plano 94-40-1947"
+},
+"34": {
+"lado": [
+"E",
+"F",
+40,
+"a0",
+"f0"
+],
+"mueve": 0,
+"por": "Es el campo que divide el plano 94-40-1947"
+},
+"6": {
+"lado": [
+"F",
+"B",
+0,
+[
+5525050.563,
+6189665.084
+],
+[
+5525878.324,
+6190528.174
+]
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-23-1946: comparten el lindero de 1.195,90 m"
+},
+"56": {
+"lado": [
+"B",
+"C",
+0,
+[
+5560125.152709776,
+6185313.116827717
+],
+[
+5560519.232471584,
+6185544.972969343
+]
+],
+"mueve": 0,
+"por": "Frente de 103,47 m y lindero sur de la parcela 945a actual"
+},
+"48": {
+"en": "ci=='XII' and se=='A' and mz=='9b' and pa in ['6','7']",
+"mueve": 6,
+"dr": 60,
+"por": "Nomenclatura sellada (manzana 9, hoy 9b, parcelas 6 y 7)"
+},
+"13": {
+"lado": [
+"A",
+"C",
+0,
+[
+5557904.93,
+6184097.24
+],
+[
+5558184.952,
+6184262.344
+]
+],
+"mueve": 0,
+"por": "Lote 4, lindero sur del lote 5 (plano 94-27-1946): comparten el lado de 325,07 m"
+},
+"66": {
+"lado": [
+"a",
+"c",
+0,
+[
+5557941.339048964,
+6200423.185730407
+],
+[
+5558203,
+6200709
+]
+],
+"mueve": 10,
+"dr": 3,
+"por": "Frentes sobre los dos caminos y nomenclatura sellada"
+},
+"51": {
+"en": "r==2045 and pa!='2045u'",
+"con": "El Tri",
+"mueve": 120,
+"dr": 10,
+"por": "Nomenclatura catastral sellada en el plano"
+}
+}

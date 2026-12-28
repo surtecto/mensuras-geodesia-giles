@@ -23,10 +23,21 @@
 "por": "Nomenclatura catastral sellada en el plano"
 },
 "22": {
-"en": "ci=='IX' and r==945",
-"mueve": 60,
-"dr": 40,
-"por": "Nomenclatura catastral sellada en el plano"
+"lado": [
+"C",
+"B",
+0,
+[
+5560125.152709776,
+6185313.116827717
+],
+[
+5560519.232471584,
+6185544.972969343
+]
+],
+"mueve": 0,
+"por": "Frente de 103,47 m y lindero sur de la parcela 945a actual"
 },
 "24": {
 "en": "ci=='I' and se=='C' and mz=='265' and pa in ['1b','1c','11']",
@@ -258,5 +269,22 @@
 "mueve": 8,
 "dr": 2,
 "por": "Nomenclatura catastral sellada en el plano; esquina con la 118be y límite con las parcelas 97"
+},
+"27": {
+"lado": [
+"H",
+"I",
+0,
+[
+5557762,
+6184181
+],
+[
+5558110.3487682305,
+6184386.388431448
+]
+],
+"mueve": 0,
+"por": "Lindero norte con Suc. Rossi y frente completo sobre la Ruta 7 junto con el lote 4 (plano 94-13-1947)"
 }
 }
