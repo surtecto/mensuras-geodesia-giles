@@ -1,0 +1,89 @@
+{
+ "4": {
+  "en": "ci=='II' and pa.str.startswith('127')",
+  "mueve": 8,
+  "dr": 16,
+  "por": "manzana 127 de la nomenclatura (superficie 2024: 7.006 m2; título: 6.842 m2)"
+ },
+ "6": {
+  "lado": [
+   "g2",
+   "E",
+   0,
+   [
+    5548404,
+    6187436
+   ],
+   [
+    5548976,
+    6186947
+   ]
+  ],
+  "mueve": 0,
+  "por": "lindero oeste de la parcela 200f (752 m; el plano da 740,55 desde el cono)"
+ },
+ "18": {
+  "en": "ci=='I' and se=='B' and mz=='145' and pa.str.match('^4')",
+  "mueve": 4,
+  "dr": 16,
+  "por": "parcelas 4a a 4f"
+ },
+ "20": {
+  "en": "ci=='I' and se=='B' and mz=='134' and pa.str.match('^4')",
+  "mueve": 4,
+  "dr": 16,
+  "por": "parcelas 4b, 4c y 4d"
+ },
+ "12": {
+  "lado": [
+   "A",
+   "I",
+   13,
+   "C",
+   "B"
+  ],
+  "mueve": 0,
+  "por": "linda con el plano 94-13-1953: comparten el lado de 711,40 m"
+ },
+ "51": {
+  "lado": [
+   "A",
+   "B",
+   37,
+   "w",
+   "j"
+  ],
+  "mueve": 0,
+  "por": "es el lote 1C del plano 94-37-1953"
+ },
+ "43": {
+  "en": "ci=='VII' and se=='A' and mz=='7' and (pa.str.match('^10[b-f]') or pa=='11a')",
+  "mueve": 6,
+  "dr": 62,
+  "por": "parcelas 10b a 10f (lote A) y 11a (lote B)"
+ },
+ "48": {
+  "en": "ci=='IX' and pa=='1039c'",
+  "con": "1A",
+  "mueve": 30,
+  "dr": 18,
+  "por": "el lote 1A es la parcela 1039c"
+ },
+ "52": {
+  "lado": [
+   "v5",
+   "v6",
+   0,
+   [
+    5558411.97,
+    6184564.78
+   ],
+   [
+    5558596.61,
+    6184253.09
+   ]
+  ],
+  "mueve": 0,
+  "por": "linda al oeste con el lote 1 (plano 94-48-1953): mismo costado, menos el camino de 9,30 m"
+ }
+}
