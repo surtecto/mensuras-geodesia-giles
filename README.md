@@ -2,13 +2,14 @@
 
 SIG web de las mensuras de la Dirección de Geodesia de la Provincia de Buenos Aires para el partido 94, año por año desde 1945, sobre el parcelario completo de 2024.
 
-**Cargado hasta ahora: 1945 a 1947.**
+**Cargado hasta ahora: 1945 a 1947 y 1991.**
 
 | Año | Planos | Firmes | Aproximadas | Sin ubicar | Números que faltan en la carpeta de origen |
 |---|---|---|---|---|---|
 | 1945 | 48 | 36 | 10 | 2 (14 y 16) | 3, 24, 25, 29, 42 y 53 |
 | 1946 | 83 | 55 | 27 | 1 (84) | 1, 16, 28, 29, 35, 58 y 87 |
 | 1947 | 60 | 52 | 8 | 0 | 11, 29, 39, 41, 54 y 60 |
+| 1991 | 25 | 11 | 14 | 0 | 10, 11, 19 y 24 |
 
 ## Método
 
@@ -25,7 +26,7 @@ SIG web de las mensuras de la Dirección de Geodesia de la Provincia de Buenos A
 | aproximada | El lugar es el correcto o muy probable, pero el calce es más flojo o los límites cambiaron |
 | sin ubicar | El plano no trae con qué ubicarlo sin suponer. Va en la lista, sin geometría |
 
-No reemplaza una mensura ni un informe catastral. Los titulares son los que figuran en los planos de cada año.
+No reemplaza una mensura ni un informe catastral. Los titulares son los que figuran en los planos de cada año. Desde 1970 la web no publica el titular ni la imagen del plano, porque puede tratarse de personas vivas.
 
 ## Datos
 
