@@ -1,0 +1,23 @@
+{
+ "cert": {
+  "3": "El fondo y la esquina sobre la Ruta 41 coinciden con las parcelas de hoy, pero el lado norte del plano queda unos 50 m más afuera que el límite actual.",
+  "4": "El norte coincide, pero el plano mide unos 50 m más hacia el sur que las parcelas de hoy.",
+  "7": "Coincide el límite con la parcela 1511; las rutas 8 y 196 cambiaron el resto del contorno y hoy no hay límites iguales con qué comparar.",
+  "12": "Se apoya en el borde actual de la Ruta 41; el ancho del campo en el plano no cierra con el de la parcela 179a de hoy.",
+  "29": "Coincide la línea entre las parcelas 1225a y 1231a; el plano es unos 25 m más ancho que las parcelas de hoy.",
+  "42": "La calle cedida y la línea norte de la 294v coinciden con las de hoy, pero los límites con las parcelas anexadas ya no existen y el callejón a la Ruta 8 queda corrido hasta unos 25 m."
+ },
+ "obs": {
+  "9": "La 1494p del plano es unos 50 m más ancha que la de hoy.",
+  "18": "Hoy la parcela 11b es más angosta que en el plano: la diferencia, de cerca de un metro y medio, queda del lado de la parcela 10. Hacia el fondo el plano mide unos 2 m más.",
+  "20": "Las parcelas de hoy tienen otra división: 1450f y 1450h.",
+  "32": "Hacia el fondo el plano es unos 6 m más ancho que las parcelas de hoy del lado de la calle.",
+  "34": "La 118am se loteó después: hoy son manzanas. Se apoya en la 118an, que sigue vigente.",
+  "35": "Hoy la línea entre 745a y 745b tiene otro recorrido.",
+  "42": "Las medidas de la calle a ceder dan 2.800 m²; el plano escribe 3.021 m².",
+  "47": "Hoy la 1618a es más angosta: falta una franja del lado de la 1588a.",
+  "53": "Hoy las cuatro parcelas figuran con la división anterior, en franjas de fondo completo.",
+  "54": "La 241c y la 241d de hoy tienen otra división, con una 241e."
+ },
+ "sin": {}
+}

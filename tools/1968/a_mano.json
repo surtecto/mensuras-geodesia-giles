@@ -1,0 +1,163 @@
+{
+ "2": {
+  "en": "ci=='I' and se=='A' and mz=='10' and pa in ['1h','1k']",
+  "mueve": 4,
+  "dr": 8,
+  "por": "Nomenclatura catastral sellada en el plano"
+ },
+ "3": {
+  "lado": [
+   "E",
+   "D",
+   0,
+   [
+    5550027,
+    6185355
+   ],
+   [
+    5550724,
+    6184743
+   ]
+  ],
+  "mueve": 0,
+  "por": "Nomenclatura catastral sellada en el plano"
+ },
+ "5": {
+  "lado": [
+   "Q",
+   "R",
+   0,
+   [
+    5560732,
+    6182192
+   ],
+   [
+    5560743,
+    6182175
+   ]
+  ],
+  "mueve": 0,
+  "por": "Nomenclatura y partida escritas en el plano, iguales a las actuales"
+ },
+ "7": {
+  "lado": [
+   "A",
+   "F",
+   0,
+   [
+    5568617,
+    6202512
+   ],
+   [
+    5568363,
+    6202254
+   ]
+  ],
+  "mueve": 0,
+  "por": "Nomenclatura y partida escritas en el plano, iguales a las actuales"
+ },
+ "12": {
+  "lado": [
+   "D",
+   "J",
+   0,
+   [
+    5549026.5,
+    6189185
+   ],
+   [
+    5549240,
+    6188689
+   ]
+  ],
+  "mueve": 0,
+  "por": "Nomenclatura y partida escritas en el plano, iguales a las actuales"
+ },
+ "18": {
+  "lado": [
+   "u",
+   "v",
+   0,
+   [
+    5550834.798420312,
+    6188681.429118079
+   ],
+   [
+    5550845.418450967,
+    6188677.176054609
+   ]
+  ],
+  "mueve": 0,
+  "por": "Nomenclatura catastral que el plano asigna, vigente"
+ },
+ "20": {
+  "en": "ci=='XI' and pa=='1450f'",
+  "con": "1450c",
+  "mueve": 80,
+  "dr": 10,
+  "por": "Nomenclatura y partida escritas en el plano, iguales a las actuales"
+ },
+ "29": {
+  "en": "ci=='X' and pa in ['1225a','1231a']",
+  "mueve": 100,
+  "dr": 10,
+  "por": "Nomenclatura que el plano asigna: las dos partes se anexaron a la 1225a y la 1231a"
+ },
+ "42": {
+  "lado": [
+   "m",
+   "l",
+   0,
+   [
+    5571364,
+    6196929
+   ],
+   [
+    5571471,
+    6197038
+   ]
+  ],
+  "mueve": 0,
+  "por": "Partida escrita en el plano; la calle cedida y el lado de la parcela 294v siguen iguales hoy"
+ },
+ "34": {
+  "lado": [
+   "k",
+   "D",
+   0,
+   [
+    5549619,
+    6188364
+   ],
+   [
+    5549538,
+    6188274
+   ]
+  ],
+  "mueve": 0,
+  "por": "Nomenclatura catastral que el plano asigna, vigente"
+ },
+ "45": {
+  "lado": [
+   "E",
+   "F",
+   44,
+   "D",
+   "G"
+  ],
+  "mueve": 0,
+  "por": "Partida escrita en el plano y lindero con el plano 94-44-1968"
+ },
+ "53": {
+  "en": "ci=='I' and se=='C' and mz=='200' and pa in ['11a','12a','13a','14a']",
+  "mueve": 4,
+  "dr": 8,
+  "por": "Nomenclatura catastral que el plano asigna, vigente"
+ },
+ "50": {
+  "en": "ci=='I' and se=='C' and mz=='253' and pa in ['7a','7b']",
+  "mueve": 8,
+  "dr": 8,
+  "por": "Nomenclatura catastral que el plano asigna, vigente"
+ }
+}
