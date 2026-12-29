@@ -1,0 +1,135 @@
+{
+ "10": {
+  "en": "ci=='IX' and se=='C' and ch=='9' and pa in ['7','8']",
+  "mueve": 6,
+  "dr": 8,
+  "por": "Partida escrita en el plano, igual a la actual"
+ },
+ "21": {
+  "en": "ci=='IX' and se=='C' and ch=='9' and pa=='11'",
+  "mueve": 6,
+  "dr": 8,
+  "por": "Partida escrita en el plano, igual a la actual"
+ },
+ "29": {
+  "lado": [
+   "E",
+   "F",
+   0,
+   [
+    5553443.5,
+    6187182.9
+   ],
+   [
+    5553487.3,
+    6187173.6
+   ]
+  ],
+  "mueve": 0,
+  "por": "Partida escrita en el plano, igual a la actual"
+ },
+ "33": {
+  "lado": [
+   "B",
+   "F",
+   0,
+   [
+    5551847.5,
+    6187563
+   ],
+   [
+    5551835.6,
+    6187524.7
+   ]
+  ],
+  "mueve": 0,
+  "por": "Partida escrita en el plano, igual a la actual"
+ },
+ "14": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5560333.17,
+    6182726.35
+   ],
+   [
+    5560586.08,
+    6182465.59
+   ]
+  ],
+  "mueve": 0,
+  "por": "Mismo lado de la ruta que en el plano 94-20-1946, ya ubicado"
+ },
+ "25": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5560586.08,
+    6182465.59
+   ],
+   [
+    5560888.51,
+    6182150.07
+   ]
+  ],
+  "mueve": 0,
+  "por": "Mismo lado de la ruta que en el plano 94-20-1946, ya ubicado"
+ },
+ "31": {
+  "lado": [
+   "B",
+   "C",
+   0,
+   [
+    5548296,
+    6187476
+   ],
+   [
+    5548905.6,
+    6187821.8
+   ]
+  ],
+  "mueve": 0,
+  "por": "Franja sobre la Ruta 7 entre las dos calles que dibuja el plano (hoy parcelas 179af, 179ag y 179ah)"
+ },
+ "32": {
+  "lado": [
+   "j",
+   "c",
+   0,
+   [
+    5562359.6,
+    6185955.9
+   ],
+   [
+    5563004.6,
+    6186331.4
+   ]
+  ],
+  "mueve": 0,
+  "por": "Límite entre las parcelas 895a y 908a, que sigue igual"
+ },
+ "36": {
+  "en": "ci=='I' and se=='C' and mz=='292' and pa=='3b'",
+  "mueve": 4,
+  "dr": 8,
+  "por": "Nomenclatura y partida escritas en el plano, iguales a las actuales"
+ },
+ "37": {
+  "en": "ci=='I' and se=='C' and mz=='299' and pa=='2'",
+  "mueve": 8,
+  "dr": 10,
+  "por": "Nomenclatura y partida escritas en el plano, iguales a las actuales"
+ },
+ "42": {
+  "en": "ci=='III' and pa=='242k'",
+  "con": "242k",
+  "mueve": 12,
+  "dr": 12,
+  "por": "La parcela 242k sigue igual"
+ }
+}

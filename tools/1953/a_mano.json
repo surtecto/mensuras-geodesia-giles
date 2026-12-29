@@ -85,5 +85,39 @@
   ],
   "mueve": 0,
   "por": "linda al oeste con el lote 1 (plano 94-48-1953): mismo costado, menos el camino de 9,30 m"
+ },
+ "10": {
+  "lado": [
+   "I",
+   "J",
+   0,
+   [
+    5566735.7,
+    6203423.8
+   ],
+   [
+    5567330.3,
+    6202864.1
+   ]
+  ],
+  "mueve": 0,
+  "por": "franja de la Ruta 8 atada al plano de ensanche 94-43-1954 del mismo campo"
+ },
+ "14": {
+  "lado": [
+   "M",
+   "F",
+   0,
+   [
+    5567830.7,
+    6202465.3
+   ],
+   [
+    5568358.4,
+    6202243.1
+   ]
+  ],
+  "mueve": 0,
+  "por": "franja de la Ruta 8 atada al plano de ensanche 94-42-1954 del mismo campo"
  }
 }

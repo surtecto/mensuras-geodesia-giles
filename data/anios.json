@@ -69,6 +69,17 @@
    ]
   },
   {
+   "anio": 1954,
+   "carpeta": "1954",
+   "planos": 47,
+   "faltan": [
+    16,
+    19,
+    32,
+    48
+   ]
+  },
+  {
    "anio": 1961,
    "carpeta": "1961",
    "planos": 84,
@@ -94,10 +105,27 @@
    ]
   },
   {
+   "anio": 1969,
+   "carpeta": "1969",
+   "planos": 43,
+   "faltan": [
+    4,
+    23
+   ]
+  },
+  {
    "anio": 1977,
    "carpeta": "1977",
    "planos": 70,
    "faltan": []
+  },
+  {
+   "anio": 1978,
+   "carpeta": "1978",
+   "planos": 43,
+   "faltan": [
+    17
+   ]
   },
   {
    "anio": 1991,
@@ -151,6 +179,27 @@
    "faltan": [
     2,
     8
+   ]
+  },
+  {
+   "anio": 1996,
+   "carpeta": "1996",
+   "planos": 13,
+   "faltan": [
+    6,
+    7,
+    8,
+    10,
+    16,
+    17
+   ]
+  },
+  {
+   "anio": 1997,
+   "carpeta": "1997",
+   "planos": 11,
+   "faltan": [
+    5
    ]
   }
  ],

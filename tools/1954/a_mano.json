@@ -1,0 +1,114 @@
+{
+ "1": {
+  "en": "ci=='I' and se=='A' and mz=='73' and pa in ['1b','13a']",
+  "mueve": 6,
+  "dr": 14,
+  "por": "parcelas 1b y 13a, en la esquina de Belgrano y España"
+ },
+ "13": {
+  "en": "ci=='I' and se=='B' and mz=='177' and pa in ['1b','1c','1d','1e','3','4a']",
+  "mueve": 8,
+  "dr": 16,
+  "por": "mitad oeste de la manzana 177: parcelas 1b a 1e, 3 y 4a"
+ },
+ "23": {
+  "en": "ci=='I' and se=='B' and mz=='133' and pa in ['1b','1c','1d','6','7','8']",
+  "mueve": 8,
+  "dr": 16,
+  "por": "esquina de Quintana y Maipú, manzana 133"
+ },
+ "27": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5551123.7,
+    6188850.8
+   ],
+   [
+    5551116.5,
+    6188825.7
+   ]
+  ],
+  "mueve": 1,
+  "dr": 1,
+  "por": "costado con la parcela 5i; el frente sale unos 2 m por el ensanche de la avenida España"
+ },
+ "31": {
+  "lado": [
+   "B",
+   "C",
+   0,
+   [
+    5548494.1,
+    6192560.9
+   ],
+   [
+    5548573.9,
+    6192052.9
+   ]
+  ],
+  "mueve": 0,
+  "por": "medidas BI y CI del plano desde la esquina este de la vieja parcela 85a (hoy vértice de la 85u)"
+ },
+ "35": {
+  "lado": [
+   "A",
+   "D",
+   36,
+   "B",
+   "C"
+  ],
+  "mueve": 2,
+  "dr": 2,
+  "por": "lindero con el plano 94-36-1954"
+ },
+ "45": {
+  "en": "ci=='I' and se=='A' and fr=='9' and pa in ['4a','4b']",
+  "mueve": 15,
+  "dr": 20,
+  "por": "parcelas 4a y 4b de la fracción IX"
+ },
+ "51": {
+  "en": "ci=='XIV' and pa in ['1818a','1818b','1818c']",
+  "mueve": 60,
+  "dr": 10,
+  "por": "parcelas 1818a, 1818b y 1818c"
+ },
+ "44": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5550350.1,
+    6195958.8
+   ],
+   [
+    5551268.1,
+    6195112.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "lado noreste A-B sobre el límite noreste de las parcelas 631v, 631w y 631t"
+ },
+ "50": {
+  "lado": [
+   "q",
+   "D",
+   0,
+   [
+    5555668.6,
+    6193926.0
+   ],
+   [
+    5555970.9,
+    6193646.3
+   ]
+  ],
+  "mueve": 20,
+  "dr": 2,
+  "por": "lado sudoeste de la parcela 609e; el lote 1 es hoy parte de la 584m"
+ }
+}
