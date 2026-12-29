@@ -1,0 +1,32 @@
+{
+ "cert": {
+  "6": "Las calles y los lotes chicos coinciden con las manzanas de hoy, pero la fracción grande sobre la calle Lavalle se dedujo del dibujo y hoy está dividida de otra manera.",
+  "15": "Se apoya en el borde de la Ruta 41 y en el campo lindero (plano 20); hoy casi no quedan límites iguales con qué comparar.",
+  "35": "Coinciden el frente a la ruta y el fondo, pero el contorno norte no sigue ningún límite de hoy.",
+  "36": "Es casi todo ruta: la rotonda y la Ruta 41 borraron los límites viejos. Se apoya en los planos vecinos.",
+  "44": "Coinciden los lados sobre la Ruta 41; el lado sur del plano pasa la línea de las parcelas de hoy.",
+  "46": "Se ubicó por el lado común con el plano 57 y el arroyo: hoy no queda ninguna línea propia.",
+  "52": "La parcela se loteó después. Coinciden el lado norte y el borde de la ruta; los demás límites ya no existen.",
+  "56": "Coinciden solo las esquinas sobre la Ruta 193; el fondo de la parcela se midió del dibujo.",
+  "68": "Coincide la división entre 382a y 382b, pero las parcelas de hoy son hasta 70 m más largas hacia el sureste que en el plano.",
+  "88": "Coincide el lado de la 1546j de hoy, pero el plano es más largo y pasa unos 30 m el límite actual con la parcela 1539a."
+ },
+ "obs": {
+  "25": "Es el mismo campo del plano 62, en otro trámite.",
+  "35": "Las medidas de la franja para la ruta dan 10.319 m²; el plano escribe 9.600 m².",
+  "49": "El archivo 94-49-1961 y el 94-89-1961 muestran el mismo plano.",
+  "53": "La 34b se ajustó a la 34b de hoy, aparte de la 34a.",
+  "60": "Las partes de la franja para la ruta dan hasta un 6 % de diferencia con las superficies que escribe el plano.",
+  "62": "Es el mismo campo del plano 25, en otro trámite.",
+  "69": "Hoy la línea entre 1003b y 1003c está unos 65 m más al norte.",
+  "73": "Hoy la 1b está dividida en 1d y 1e.",
+  "79": "Hoy la línea entre 3b y 3c está corrida menos de un metro.",
+  "83": "Hoy la 5b y la 5c tienen otra división.",
+  "84": "Hoy la 1632a mide unos 165 m más hacia el noroeste y unos 25 m menos de ancho que en el plano.",
+  "87": "La línea entre 1782a y 1782b de hoy está corrida unos 40 m.",
+  "89": "El archivo 94-89-1961 y el 94-49-1961 muestran el mismo plano.",
+  "92": "Hoy la 11b y la 3c llegan a otra división: 11c y 3d.",
+  "68": "Hoy las tres parcelas son más grandes que en el plano."
+ },
+ "sin": {}
+}

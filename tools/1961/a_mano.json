@@ -1,0 +1,19 @@
+{
+"6":{"en":"ci=='I' and se=='B' and mz=='198f'","con":"198-7","mueve":40,"dr":16,"por":"Nomenclatura catastral sellada en el plano"},
+"7":{"en":"ci=='IX' and pa in ['1079g','1079h','1079j','1079k','1079m','1079p','1079r','1079s','1079t','1079u','1079v']","mueve":150,"dr":36,"por":"Nomenclatura catastral sellada en el plano"},
+"15":{"en":"ci=='VI' and pa=='571b'","con":"Remanente 571b","mueve":120,"dr":14,"por":"Nomenclatura catastral sellada en el plano"},
+"17":{"en":"ci=='II' and r==56","mueve":70,"dr":14,"por":"Nomenclatura catastral sellada en el plano"},
+"22":{"en":"ci=='II' and pa in ['36t','36u','36z','36ac']","mueve":150,"dr":8,"por":"Partida y nomenclatura: 36r y 36s son hoy 36t, 36u, 36z y 36ac"},
+"39":{"en":"p in ['4496',4496]","mueve":150,"dr":10,"por":"Partida del plano"},
+"41":{"lado":["A","D",0,[5564391.7,6197256.6],[5564429.24,6197303.4]],"mueve":4,"dr":1,"por":"Esquina de la parcela 1586a de 2024 sobre la Ruta 193"},
+"46":{"lado":["n15","n17",57,"n15","n17"],"mueve":0,"por":"Lado compartido con el plano 94-57-1961"},
+"50":{"lado":["n114","n125",57,"n1","n2"],"mueve":5,"dr":1,"por":"Lado compartido con el plano 94-57-1961"},
+"51":{"lado":["D","N",0,[5549305.36,6188747.88],[5549516.41,6188980.38]],"mueve":5,"dr":1,"por":"Calle de 15 m compartida con el plano 94-50-1961"},
+"54":{"lado":["B","C",0,[5563528.5,6184990.8],[5563098.5,6185699.6]],"mueve":8,"dr":1,"por":"Partida del plano: la 910 es hoy la parte noreste de la 910b, entre la 909 y la 912"},
+"56":{"lado":["A","B",0,[5552556.3,6186764.0],[5552635.42,6186980.71]],"mueve":4,"dr":1,"por":"Nomenclatura del plano: frente de la parcela 2 de la quinta 14 sobre la Ruta 193"},
+"69":{"en":"ci==\"IX\" and pa in (\"1003b\",\"1003c\")","corre":[-3,-2],"mueve":25,"dr":6,"por":"parcelas 1003b y 1003c de 2024"},
+"83":{"en":"ci==\"I\" and se==\"B\" and mz==\"107\" and pa in (\"5b\",\"5c\")","mueve":10,"dr":8,"por":"parcelas 5b y 5c de 2024 y partida"},
+"84":{"en":"ci==\"XII\" and pa==\"1632a\"","mueve":60,"dr":8,"por":"parcela 1632a de 2024 y partida"},
+"88":{"lado":["C","D",0,[5565019.8,6202100.1],[5565223.6,6202316.0]],"mueve":15,"dr":3,"por":"vértice oeste y lado noroeste de la parcela 1546j de 2024 y partida"},
+"92":{"en":"ci==\"I\" and se==\"A\" and mz==\"54\" and pa in (\"11c\",\"11a\",\"3d\")","mueve":10,"dr":8,"por":"parcelas 11a, 11c y 3d de 2024 y partida"}
+}

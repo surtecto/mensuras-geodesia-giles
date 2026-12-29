@@ -1,0 +1,360 @@
+{
+"41": {
+"en": "ci=='I' and se=='B' and mz=='188' and pa in ['1','16']",
+"mueve": 5,
+"dr": 14,
+"por": "Nomenclatura sellada: parcelas 1 y 16 de la manzana 188"
+},
+"54": {
+"en": "ci=='I' and se=='B' and mz=='187' and pa=='7'",
+"mueve": 4,
+"dr": 14,
+"por": "Nomenclatura sellada: parcela 7 de la manzana 187, que conserva la superficie del plano"
+},
+"56": {
+"lado": [
+"c",
+"B",
+0,
+[
+5550404.2,
+6187981.1
+],
+[
+5550437.9,
+6187970.9
+]
+],
+"mueve": 2,
+"dr": 2,
+"por": "Partidas 4471 y 4472 anotadas en el plano: el límite entre los lotes 15 y 16 es el de las parcelas 14 y 15b"
+},
+"57": {
+"en": "ci=='I' and se=='C' and mz=='294' and pa=='3a'",
+"mueve": 5,
+"dr": 14,
+"por": "Nomenclatura sellada: parcela 3a de la manzana 294, que conserva la superficie del plano"
+},
+"52": {
+"en": "ci=='I' and se=='C' and mz=='294' and pa=='2a'",
+"mueve": 5,
+"dr": 14,
+"por": "Nomenclatura sellada: parcela 2a de la manzana 294, que conserva la superficie del plano"
+},
+"50": {
+"en": "ci=='I' and se=='C' and mz=='297' and pa in ['3b','4a','4b']",
+"mueve": 6,
+"dr": 14,
+"por": "Nomenclatura sellada: parcelas 3 y 4 de la manzana 297"
+},
+"46": {
+"en": "ci=='I' and se=='C' and mz=='297' and pa=='2a'",
+"mueve": 6,
+"dr": 14,
+"por": "Nomenclatura sellada: parcela 2a de la manzana 297, que conserva la superficie del plano"
+},
+"49": {
+"en": "ci=='I' and se=='C' and mz=='298'",
+"mueve": 6,
+"dr": 14,
+"por": "Nomenclatura sellada: manzana 298, que conserva la superficie del plano"
+},
+"37": {
+"lado": [
+"A",
+"D",
+0,
+[
+5533783.5,
+6170834.3
+],
+[
+5533855.3,
+6170906
+]
+],
+"mueve": 3,
+"dr": 2,
+"por": "Nomenclatura sellada: manzana 1 de Franklin; frente de 100 m sobre la calle del noroeste"
+},
+"12": {
+"en": "ci=='I' and se=='A' and mz=='68' and pa in ['8a','8b','8c','8d','8e','8f','8g','8h']",
+"mueve": 25,
+"dr": 16,
+"por": "Partida 2906 y esquina de General Mitre y San Martín, manzana 68"
+},
+"42": {
+"lado": [
+"B",
+"C",
+0,
+[
+5550362,
+6187916
+],
+[
+5550345,
+6187848
+]
+],
+"mueve": 7,
+"dr": 3,
+"por": "Partida 765: parcela 120c, sobre la prolongación de San Martín"
+},
+"55": {
+"lado": [
+"A",
+"D",
+0,
+[
+5550396,
+6187965
+],
+[
+5550363,
+6187836
+]
+],
+"mueve": 10,
+"dr": 3,
+"por": "Nomenclatura sellada: 121, entre la prolongación de San Martín, la Ruta 7 y el camino a Mercedes; linda con el plano 94-39-1948"
+},
+"47": {
+"lado": [
+"B",
+"C",
+0,
+[
+5549952,
+6188096
+],
+[
+5549985,
+6188175
+]
+],
+"mueve": 10,
+"dr": 3,
+"por": "Forma y medidas: lado de 80,40 m y diagonal de la manzana 185b, y parcelas 124p y 124r"
+},
+"45": {
+"lado": [
+"x",
+"P",
+47,
+"e",
+"H"
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-47-1948: comparten el lado de 449,61 m"
+},
+"44": {
+"lado": [
+"a",
+"r",
+42,
+"A",
+"D"
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-42-1948: comparten el lado de 65 m"
+},
+"53": {
+"lado": [
+"b",
+"A",
+56,
+"a",
+"A"
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-56-1948: el lote 17 linda con el 16"
+},
+"40": {
+"en": "ci=='I' and se=='D' and qt=='11' and pa=='2' and mz==''",
+"con": "Remanente",
+"mueve": 8,
+"dr": 14,
+"por": "Nomenclatura sellada: parcela 2 de la quinta 11"
+},
+"62": {
+"lado": [
+"F",
+"H",
+0,
+[
+5549190,
+6190203
+],
+[
+5548969,
+6189952
+]
+],
+"mueve": 8,
+"dr": 2,
+"por": "Mismo terreno que el plano 94-74-1946, al que reemplaza"
+},
+"63": {
+"lado": [
+"M",
+"N",
+0,
+[
+5549537,
+6188274
+],
+[
+5549893,
+6188664
+]
+],
+"mueve": 6,
+"dr": 2,
+"por": "Partida 4758: parcela 118df, entre el camino y el arroyo de Giles"
+},
+"36": {
+"lado": [
+"C",
+"B",
+0,
+[
+5533777.3,
+6170825.5
+],
+[
+5533791.4,
+6170811.4
+]
+],
+"mueve": 3,
+"dr": 2,
+"por": "Vínculo con el plano 94-37-1948: la manzana 8 está cruzando la calle de 12,45 m; hoy es la manzana 4"
+},
+"38": {
+"lado": [
+"C",
+"B",
+0,
+[
+5533791.4,
+6170811.4
+],
+[
+5533848.8,
+6170755.2
+]
+],
+"mueve": 3,
+"dr": 2,
+"por": "Vínculo con el plano 94-36-1948, lote 6 de la misma manzana; hoy es la manzana 4"
+},
+"2": {
+"en": "ci=='I' and se=='C' and mz=='289' and pa in ['1c','2a','2b']",
+"con": "1",
+"mueve": 60,
+"dr": 10,
+"por": "Nomenclatura sellada: manzana 289, sobre José Pichetto e Intendente Guevara"
+},
+"79": {
+"lado": [
+"n5",
+"n0",
+3,
+"19",
+"1"
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-3-1948: subdivide sus lotes 1 a 9"
+},
+"81": {
+"lado": [
+"n2",
+"n3",
+2,
+"D",
+"C"
+],
+"mueve": 0,
+"por": "Vínculo con el plano 94-2-1948: divide su lote 5"
+},
+"64": {
+"lado": [
+"P",
+"A",
+0,
+[
+5549226.2,
+6188014.4
+],
+[
+5549485.7,
+6188162.2
+]
+],
+"mueve": 6,
+"dr": 2,
+"por": "Partida 4495 (lindera) y medidas: arranca en la esquina de 179an, sobre la Ruta 7, y llega al cruce con el camino a San Antonio de Areco"
+},
+"76": {
+"lado": [
+"A",
+"D",
+0,
+[
+5560851.9,
+6205799.0
+],
+[
+5562146.2,
+6205384.7
+]
+],
+"mueve": 25,
+"dr": 1,
+"por": "El triángulo entre la ruta y la vía es hoy 643a y 643b"
+},
+"88": {
+"lado": [
+"B",
+"K",
+0,
+[
+5566355.49596379,
+6203780.579128645
+],
+[
+5566427.7586119305,
+6203871.145474638
+]
+],
+"mueve": 3,
+"dr": 1,
+"por": "La fracción A es hoy la parcela 1520c; el lado B-K es el quiebre de 116 m de su límite norte"
+},
+"71": {
+"en": "ci=='VIII' and pa in ['713c','713d','714a','714b','714c','714d','714e','714f','715a','715b','715c']",
+"mueve": 9,
+"dr": 3,
+"por": "Nomenclatura sellada: parcelas 713c a 715c, sin el camino"
+},
+"75": {
+"en": "ci=='VIII' and pa=='775b'",
+"con": "B-3",
+"mueve": 9,
+"dr": 3,
+"por": "Nomenclatura sellada: parcela 775b, que conserva la superficie del lote B-3"
+},
+"77": {
+"en": "ci=='IX' and pa in ['1111a','1111d']",
+"mueve": 8,
+"dr": 3,
+"por": "Nomenclatura sellada: parcelas 1111a y 1111d, sobre el lado interior del camino"
+},
+"83": {
+"en": "ci=='III' and pa in ['255a','255b','255c','255d','255e','255f','255g','255h']",
+"mueve": 9,
+"dr": 3,
+"por": "Nomenclatura sellada: parcelas 255a a 255h, sin el camino"
+}
+}
