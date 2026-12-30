@@ -26,6 +26,8 @@ for n in sorted(D):
     if not RESERVA and not os.path.exists(R+fn):
         g=im.convert('L'); s=min(1,2200/max(w,h)); g=g.resize((int(w*s),int(h*s)),Image.LANCZOS) if s<1 else g; g.save(R+fn,quality=60,method=4)
     a=dict(n=n,fecha=k.get('f',''),anio_plano=k.get('y'),titular='' if RESERVA else k.get('t',''),profesional=k.get('pr',''),objeto=k.get('o',''),lugar=k.get('l',''),sup_m2=k.get('sup'),partidas_plano=k.get('pd',[]),nomencla_plano=k.get('nm',''),tipo=k.get('tipo','Otra'),obs=' '.join(filter(None,(k.get('obs'),Q['obs'].get(str(n)),Q['cert'].get(str(n))))))
+    if RESERVA:
+        import re; a['obs']=re.sub(r'[^.]*\ba nombre de\b[^.]*\.\s*','',a['obs']).strip() # las notas tampoco llevan dueños
     base=dict(id=f'94-{n}-{y}',anio=int(y),**a,drive=None if RESERVA else 'https://drive.google.com/file/d/'+cad[f'94-{n}-{y}']['g']+'/view',imagen=None if RESERVA else fn,img_w=w,img_h=h)
     if RESERVA: base['reservado']=True
     if str(n) in Q['sin'] or n not in AJ:

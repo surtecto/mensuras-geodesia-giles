@@ -160,6 +160,16 @@
    ]
   },
   {
+   "anio": 1970,
+   "carpeta": "1970",
+   "planos": 50,
+   "faltan": [
+    1,
+    9,
+    18
+   ]
+  },
+  {
    "anio": 1977,
    "carpeta": "1977",
    "planos": 70,
@@ -171,6 +181,17 @@
    "planos": 43,
    "faltan": [
     17
+   ]
+  },
+  {
+   "anio": 1979,
+   "carpeta": "1979",
+   "planos": 53,
+   "faltan": [
+    26,
+    28,
+    52,
+    55
    ]
   },
   {
@@ -275,6 +296,12 @@
     19,
     24
    ]
+  },
+  {
+   "anio": 2000,
+   "carpeta": "2000",
+   "planos": 19,
+   "faltan": []
   }
  ],
  "inventario": {
