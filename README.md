@@ -56,6 +56,7 @@ No reemplaza una mensura ni un informe catastral. Los titulares son los que figu
 - `data/base/`: parcelas 2024 (comprimidas), límite, catastro urbano c. 1938, caminos y mensuras 1825 a 1923.
 - `planos/AAAA/`: imagen de cada plano.
 - `tools/comun/`: scripts que sirven para cualquier año. `tools/1946/`, `tools/1947/` y siguientes: medidas transcriptas, datos puestos a mano y dudas de cada año. `tools/1945/`: los scripts de la primera prueba. Llevan las rutas de la máquina donde se corrieron.
+- `analisis.js`: la sección Análisis. La circunscripción, el objeto y el profesional unificado se deducen en el navegador (`derivar` en `app.js`), así que los años nuevos entran solos en las listas, los gráficos y los mapas. `data/base/circunscripciones.json` sale de las parcelas 2024 con `tools/circunscripciones.py`.
 
 ## Cómo se suma un año
 

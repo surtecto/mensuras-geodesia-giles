@@ -11,28 +11,30 @@
 <header>
   <button id="bPanel" class="ico" aria-label="Mostrar u ocultar el panel">☰</button>
   <h1>Mensuras de Geodesia <span>San Andrés de Giles · partido 94</span></h1>
+  <nav id="vistas" aria-label="Vista"><button data-v="mapa" class="on" aria-pressed="true">Mapa</button><button data-v="analisis" aria-pressed="false">Análisis</button></nav>
   <div class="buscar"><input id="q" type="search" placeholder="Plano, titular, calle, nomenclatura o partida" aria-label="Buscar" autocomplete="off"><div id="qr" role="listbox"></div></div>
   <button id="bTema" class="ico"></button>
 </header>
 <main>
 <aside id="panel">
   <nav role="tablist">
-    <button data-t="capas" class="on">Capas</button><button data-t="mens">Mensuras</button><button data-t="herr">Herramientas</button><button data-t="anal">Análisis</button><button data-t="info">Método</button>
+    <button data-t="mens" class="on">Mensuras</button><button data-t="capas">Capas</button><button data-t="herr">Herramientas</button><button data-t="info">Método</button>
   </nav>
-  <section id="t-capas" class="tab on">
+  <section id="t-capas" class="tab">
     <h2>Fondo</h2><div class="fila"><label><input id="satOn" type="checkbox" checked> Imagen satelital</label><input id="satOp" type="range" min=".05" max="1" step=".05" value="1" aria-label="Opacidad de la imagen satelital"></div>
     <label class="fila">Encima <select id="base"></select></label>
     <label class="fila">Opacidad del mapa de encima <input id="baseOp" type="range" min="0" max="1" step=".05" value="1"></label>
     <h2>Capas <small>de arriba hacia abajo</small></h2><ul id="capas"></ul>
     <h2>Color de las mensuras</h2>
-    <select id="tema" aria-label="Color de las mensuras"><option value="certeza">Certeza de la ubicación</option><option value="tipo">Objeto del plano</option><option value="prof">Profesional</option><option value="sup">Superficie</option><option value="div">Parcelas 2024 dentro de cada una</option></select>
+    <select id="tema" aria-label="Color de las mensuras"><option value="certeza">Certeza de la ubicación</option><option value="tipo">Objeto del plano</option><option value="prof">Profesional (los 7 con más planos)</option><option value="sup">Superficie</option><option value="div">Parcelas 2024 dentro de cada una</option></select>
     <div id="ley"></div>
     <h2>Agregar una capa propia</h2>
     <button id="bImp">Abrir archivo (GeoJSON, KML, GPX o SHP en .zip)</button><input id="fImp" type="file" accept=".geojson,.json,.kml,.gpx,.zip" multiple hidden>
     <details><summary>Servicio web (WMS o teselas XYZ)</summary><input id="wUrl" placeholder="https://… o {z}/{x}/{y}" aria-label="Dirección del servicio"><input id="wCapa" placeholder="Nombre de la capa (solo WMS)" aria-label="Capa WMS"><button id="bWms">Agregar servicio</button></details>
   </section>
-  <section id="t-mens" class="tab">
-    <div class="filtros"><select id="fCert" aria-label="Certeza"><option value="">Toda certeza</option><option>firme</option><option>aproximada</option><option>sin ubicar</option></select><select id="fTipo" aria-label="Objeto"><option value="">Todo objeto</option></select><select id="fProf" aria-label="Profesional"><option value="">Todo profesional</option></select></div>
+  <section id="t-mens" class="tab on">
+    <h2>Agrupar por</h2><div id="grupos" class="seg"><button data-k="circ" class="on" aria-pressed="true">Circunscripción</button><button data-k="anio" aria-pressed="false">Año</button><button data-k="clase" aria-pressed="false">Objeto</button><button data-k="prof" aria-pressed="false">Profesional</button></div>
+    <details class="fil"><summary id="tFil">Filtros</summary><div class="filtros"><select id="fCirc" aria-label="Circunscripción"><option value="">Toda circunscripción</option></select><select id="fClase" aria-label="Objeto"><option value="">Todo objeto</option></select><select id="fProf" aria-label="Profesional"><option value="">Todo profesional</option></select><select id="fCert" aria-label="Certeza"><option value="">Toda certeza</option><option>firme</option><option>aproximada</option><option>sin ubicar</option></select></div></details>
     <p id="cuenta"></p><ol id="lista"></ol>
   </section>
   <section id="t-herr" class="tab">
@@ -48,25 +50,27 @@
     <div class="bot"><button data-x="geojson">GeoJSON</button><button data-x="kml">KML</button><button data-x="shp">SHP</button><button data-x="csv">CSV</button></div>
     <h2>Mapa</h2><div class="bot"><button id="bPrint">Imprimir o PDF</button><button id="bLink">Copiar enlace a esta vista</button><button id="bGrid">Grilla POSGAR</button><button id="bFull">Pantalla completa</button><button id="bGps">Mi ubicación</button></div>
   </section>
-  <section id="t-anal" class="tab"><div id="stats"></div></section>
   <section id="t-info" class="tab" lang="es">
     <h2>Qué es</h2><p>Cada plano de mensura que guarda Geodesia se volvió a dibujar con sus propios lados y ángulos y se ubicó sobre el parcelario 2024. Están cargados 1945 a 1949, 1953 a 1955, 1961 a 1962, 1968 a 1970, 1977 a 1979 y 1991 a 2000.</p>
     <h2>Cómo se ubicó cada una</h2><ol><li>Se leyeron en el plano los lados, los ángulos, las superficies, los linderos y los sellos.</li><li>Con esas medidas se armó el polígono y se comparó su superficie con la escrita.</li><li>Se buscó el lugar por la nomenclatura del sello de Catastro, por la partida (la vieja Guía de Contribución sigue siendo la partida actual), por la esquina, por un plano vecino o por la forma.</li><li>Se lo giró y trasladó sin deformarlo, buscando la posición en que más lados caen sobre límites de 2024 con la misma dirección. En las rutas se usó el borde interior de la franja, que es el límite actual.</li><li>Después se llevaron sus lados y vértices a los de las parcelas 2024. Donde hoy no hay límite, el lado conserva la forma del plano. La capa «Según medidas del plano, sin ajustar» muestra cómo era antes de ese paso.</li></ol>
     <h2>Qué quiere decir la certeza</h2><dl><dt>Firme</dt><dd>Hay un dato que identifica el lugar o una forma inconfundible, y más de la mitad de sus límites cae sobre límites actuales (a menos de 1,2 m en los lotes chicos y de 7,5 m en los campos). La ficha dice cuánto del perímetro quedó a menos de 1 m de un límite de 2024 y cuánto hubo que mover el vértice más corrido.</dd><dt>Aproximada</dt><dd>El lugar es el correcto o muy probable, pero los límites actuales cambiaron o el calce es más flojo.</dd><dt>Sin ubicar</dt><dd>El plano no trae con qué ubicarla sin suponer. Figura en la lista con sus datos, sin polígono.</dd></dl>
+    <h2>Cómo se agrupan</h2><p>La circunscripción es la que ocupa hoy la mayor parte del plano, aunque el sello viejo diga otra. El objeto se deduce de la carátula: si dice que anexa o unifica va en «Anexión o unificación», aunque también divida. Un mismo profesional se cuenta junto aunque su nombre figure entero o con iniciales.</p>
     <h2>Límites</h2><p>La diferencia mide contra el parcelario 2024, no contra mojones. No reemplaza una mensura ni un informe catastral. Los titulares son los que figuran en los planos de cada año y no los actuales.</p>
     <h2>Fuentes</h2><p>Planos: Dirección de Geodesia de la Provincia de Buenos Aires. Parcelario 2024: Consulta COU, Municipalidad de San Andrés de Giles. Catastro c. 1938 y mensuras 1825 a 1923: <a href="https://surtecto.github.io/atlas-mensuras-giles/" target="_blank" rel="noopener">Atlas de Mensuras de Giles</a>.</p><p>Juan Patricio Addesso · Surtectura</p>
   </section>
 </aside>
-<div id="mapa"><div id="cortina" hidden><i></i></div><div id="aviso" role="status"></div></div>
+<div id="mapa"><div id="solo" hidden></div><div id="cortina" hidden><i></i></div><div id="aviso" role="status"></div></div>
 <aside id="ficha" hidden></aside>
 </main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="rayas" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="var(--raya)" stroke-width="2"/></pattern></defs></svg>
+<section id="analisis" aria-label="Análisis" hidden></section>
 <footer>
-  <div id="linea"><button id="play" class="ico" aria-label="Recorrer los años">▶</button><div id="barras"></div></div>
+  <div id="linea"><button id="play" class="ico" aria-label="Recorrer los años">▶</button><button id="bTodos" title="Un clic en un año deja ese solo; arrastrando se elige un período">Todos</button><div id="barras"></div></div>
   <div id="coord"></div>
 </footer>
 <section id="tabla" hidden><header><b id="tablaT">Tabla</b><button id="tablaX" class="ico" aria-label="Cerrar">✕</button></header><div></div></section>
 <dialog id="visor"><header><b></b><span><button data-v="menos" class="ico" aria-label="Alejar">−</button><button data-v="mas" class="ico" aria-label="Acercar">+</button><button data-v="giro" class="ico" aria-label="Girar">⟳</button><button data-v="x" class="ico" aria-label="Cerrar">✕</button></span></header><div class="lienzo"><img alt=""></div></dialog>
 <script src="lib/leaflet/leaflet.js"></script><script src="lib/leaflet-geoman.min.js"></script><script src="lib/turf.min.js"></script><script src="lib/proj4.js"></script><script src="lib/togeojson.umd.js"></script>
-<script src="app.js"></script>
+<script src="app.js"></script><script src="analisis.js"></script>
 <script src="firma.js" defer data-en="#mapa@bl@10px@10px"></script>
 </body></html>
