@@ -1,0 +1,573 @@
+{
+ "6": {
+  "lado": [
+   "X",
+   "I",
+   0,
+   [
+    5549998.5,
+    6188206.5
+   ],
+   [
+    5550077,
+    6188388
+   ]
+  ],
+  "mueve": 6,
+  "por": "La mensura lindera 94-9-1949 y las esquinas de 185b/3, 200 y 201"
+ },
+ "9": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5549951,
+    6188096
+   ],
+   [
+    5550077.5,
+    6188388.8
+   ]
+  ],
+  "mueve": 4,
+  "por": "Lindero con 94-6-1949; coinciden la esquina de 185b/15 y la de 150/9"
+ },
+ "12": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5550400.1,
+    6187965.2
+   ],
+   [
+    5550363.8,
+    6187835.9
+   ]
+  ],
+  "mueve": 0,
+  "por": "Reemplaza al 94-55-1948, mismo polígono"
+ },
+ "18": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5551516.6,
+    6187730.6
+   ],
+   [
+    5551592.6,
+    6187701.5
+   ]
+  ],
+  "mueve": 1,
+  "por": "Línea norte de 291/4c y alineación con 94-21-1949"
+ },
+ "21": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5551605.6,
+    6187697.3
+   ],
+   [
+    5551681.4,
+    6187666.9
+   ]
+  ],
+  "mueve": 1,
+  "por": "Borde sur de la manzana 292 actual: la franja quedó en la ruta"
+ },
+ "20": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5551158.5,
+    6189556.8
+   ],
+   [
+    5551198.9,
+    6189519.3
+   ]
+  ],
+  "mueve": 2,
+  "por": "Es el lote 12 del plano 94-61-1948"
+ },
+ "24": {
+  "lado": [
+   "f1",
+   "c1",
+   0,
+   [
+    5550316.5,
+    6187703.5
+   ],
+   [
+    5550388.5,
+    6187644
+   ]
+  ],
+  "mueve": 2,
+  "por": "Límite norte de las seis parcelas 126a a 126f, de la misma profundidad"
+ },
+ "27": {
+  "lado": [
+   "a1",
+   "c1",
+   0,
+   [
+    5551925.9,
+    6187760.3
+   ],
+   [
+    5551895.3,
+    6187670.4
+   ]
+  ],
+  "mueve": 3,
+  "por": "Esquinas noroeste de las manzanas 284 y 295"
+ },
+ "33": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5550400.1,
+    6187965.2
+   ],
+   [
+    5550363.8,
+    6187835.9
+   ]
+  ],
+  "mueve": 0,
+  "por": "Reemplaza al 94-12-1949, mismo polígono"
+ },
+ "37": {
+  "lado": [
+   "C",
+   "B",
+   0,
+   [
+    5551350.05,
+    6187886.5
+   ],
+   [
+    5551343.2,
+    6187867.8
+   ]
+  ],
+  "mueve": 1.5,
+  "por": "Esquina noreste de la manzana 288b; la parcela 2g termina donde el plano pone B"
+ },
+ "38": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5558701,
+    6182824
+   ],
+   [
+    5558981,
+    6182382
+   ]
+  ],
+  "mueve": 12,
+  "por": "Parcelas 1075a y 1075b: el quiebre C-D coincide"
+ },
+ "40": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5551698,
+    6185350
+   ],
+   [
+    5552401,
+    6184712
+   ]
+  ],
+  "mueve": 0,
+  "por": "Conjunto de 194a, 194b y 194c"
+ },
+ "31": {
+  "lado": [
+   "a",
+   "c",
+   0,
+   [
+    5564246,
+    6191936
+   ],
+   [
+    5564790,
+    6191073
+   ]
+  ],
+  "mueve": 0,
+  "por": "Límite noreste de 388a y 388b"
+ },
+ "34": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5543253,
+    6184833
+   ],
+   [
+    5543381,
+    6185599
+   ]
+  ],
+  "mueve": 4,
+  "por": "Frente oeste de 486a a 486d"
+ },
+ "30": {
+  "lado": [
+   "B",
+   "C",
+   0,
+   [
+    5562263,
+    6204825
+   ],
+   [
+    5562804,
+    6205365
+   ]
+  ],
+  "mueve": 0,
+  "por": "Límite con 1514 y línea norte de 1549b; comparte los puntos A y B con el 94-29-1949"
+ },
+ "29": {
+  "lado": [
+   "D",
+   "E",
+   0,
+   [
+    5562263,
+    6204825
+   ],
+   [
+    5562299,
+    6204792
+   ]
+  ],
+  "mueve": 0,
+  "por": "D y E son los puntos B y A del 94-30-1949; el camino sigue la línea norte de 1549b"
+ },
+ "32": {
+  "lado": [
+   "C",
+   "D",
+   0,
+   [
+    5563470,
+    6205985
+   ],
+   [
+    5564105,
+    6205531
+   ]
+  ],
+  "mueve": 0,
+  "por": "Límite con Exaltación de la Cruz y borde del ferrocarril"
+ },
+ "42": {
+  "lado": [
+   "a",
+   "b",
+   0,
+   [
+    5551661.5,
+    6188178
+   ],
+   [
+    5551740,
+    6188147
+   ]
+  ],
+  "mueve": 2,
+  "por": "Manzanas 248a y 248b, abiertas después por una calle"
+ },
+ "64": {
+  "lado": [
+   "20",
+   "23",
+   22,
+   "20",
+   "23"
+  ],
+  "mueve": 0,
+  "por": "Copia del excedente del plano 94-22-1949"
+ },
+ "52": {
+  "lado": [
+   "A1",
+   "A2",
+   22,
+   "1",
+   "2"
+  ],
+  "mueve": 0,
+  "por": "Divide los lotes A y C del plano 94-22-1949"
+ },
+ "45": {
+  "lado": [
+   "G",
+   "F",
+   0,
+   [
+    5549125.8,
+    6186134.7
+   ],
+   [
+    5549313.1,
+    6186617
+   ]
+  ],
+  "mueve": 0,
+  "por": "Nomenclatura sellada y partida 33: parcelas 195a y 195b, borde oeste"
+ },
+ "46": {
+  "lado": [
+   "E",
+   "D",
+   0,
+   [
+    5554478,
+    6190663.4
+   ],
+   [
+    5554537.1,
+    6190609.7
+   ]
+  ],
+  "mueve": 0,
+  "por": "Partida 3643: parcela 23a, que conserva las medidas del lote 5a"
+ },
+ "47": {
+  "lado": [
+   "a",
+   "b",
+   0,
+   [
+    5551476.8,
+    6188686.2
+   ],
+   [
+    5551489.3,
+    6188726.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "Nomenclatura sellada: manzana 211, parcelas 8a y 8b"
+ },
+ "49": {
+  "lado": [
+   "F",
+   "E",
+   0,
+   [
+    5550940.2,
+    6188688.3
+   ],
+   [
+    5550953.3,
+    6188726.4
+   ]
+  ],
+  "mueve": 0,
+  "por": "Partida 3236: parcela 9 de la manzana 97; el lote 2 es la 10"
+ },
+ "77": {
+  "lado": [
+   "B",
+   "C",
+   0,
+   [
+    5550957.9,
+    6188724.7
+   ],
+   [
+    5550969.3,
+    6188764.8
+   ]
+  ],
+  "mueve": 0,
+  "por": "Vínculo con el plano 94-49-1949 y distancia a Maipú: parcela 2 de la manzana 97"
+ },
+ "76": {
+  "lado": [
+   "B",
+   "C",
+   0,
+   [
+    5551387.2,
+    6189575.2
+   ],
+   [
+    5551360,
+    6189515.1
+   ]
+  ],
+  "mueve": 0,
+  "por": "Avenida España y Jorge Morgan: los lotes son las parcelas 1 a 5g de la manzana 308"
+ },
+ "71": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5563605,
+    6195952.8
+   ],
+   [
+    5563844.623068597,
+    6195725.04896686
+   ]
+  ],
+  "mueve": 0,
+  "por": "Partida 1652: parcela 325 y su límite con la 350a"
+ },
+ "74": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5563646.9,
+    6196587
+   ],
+   [
+    5563896.6,
+    6196350.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "Partidas 3606 a 3608: borde norte de la parcela 1615"
+ },
+ "70": {
+  "lado": [
+   "A",
+   "B",
+   74,
+   "D",
+   "C"
+  ],
+  "mueve": 0,
+  "por": "Vínculo con el plano 94-74-1949, lindero al sudoeste"
+ },
+ "73": {
+  "lado": [
+   "A",
+   "B",
+   70,
+   "D",
+   "C"
+  ],
+  "mueve": 0,
+  "por": "Vínculo con el plano 94-70-1949, lindero al sudoeste"
+ },
+ "53": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5553856,
+    6207823
+   ],
+   [
+    5554120,
+    6207778
+   ]
+  ],
+  "mueve": 0,
+  "por": "Nomenclatura sellada: Circ. VII Parc. 665b, que conserva forma y superficie"
+ },
+ "63": {
+  "lado": [
+   "F",
+   "H",
+   0,
+   [
+    5562965,
+    6205549
+   ],
+   [
+    5563327,
+    6205900
+   ]
+  ],
+  "mueve": 0,
+  "por": "Límite actual de la parcela 642e sobre el camino, con el mismo largo y el mismo quiebre"
+ },
+ "56": {
+  "lado": [
+   "128",
+   "129",
+   0,
+   [
+    5539571,
+    6176035
+   ],
+   [
+    5543696,
+    6171989
+   ]
+  ],
+  "mueve": 0,
+  "por": "Límite con Mercedes: parcelas 2045u, 2046a y 2107a"
+ },
+ "55": {
+  "lado": [
+   "SO",
+   "NO",
+   0,
+   [
+    5551270.4,
+    6187626.1
+   ],
+   [
+    5551300.7,
+    6187710.1
+   ]
+  ],
+  "mueve": 0,
+  "por": "Vínculo con el plano 94-81-1948: manzanas 302, 303 y 304"
+ },
+ "72": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5563347.783889823,
+    6196267.857112175
+   ],
+   [
+    5563568.689296474,
+    6196058.1092976155
+   ]
+  ],
+  "mueve": 0,
+  "por": "Vínculo con el plano 94-73-1949, lindero al nordeste; partida 1144, parcela 1617"
+ }
+}

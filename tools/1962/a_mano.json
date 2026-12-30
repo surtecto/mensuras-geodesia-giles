@@ -1,0 +1,196 @@
+{
+"1": {
+"en": "ci==\"I\" and se==\"B\" and mz==\"119\" and pa in (\"1b\",\"1c\",\"1d\")",
+"mueve": 8,
+"dr": 8,
+"por": "parcelas 1b, 1c y 1d de 2024: esquina de Rivadavia y Pellegrini"
+},
+"3": {
+"lado": [
+"Q",
+"C",
+0,
+[
+5549098.2,
+6188130.2
+],
+[
+5549370.1,
+6188433.9
+]
+],
+"mueve": 12,
+"dr": 2,
+"por": "Lado compartido con el plano 94-60-1961"
+},
+"6": {
+"en": "ci==\"I\" and se==\"E\" and mz==\"317\"",
+"con": "Mz. 317",
+"mueve": 15,
+"dr": 14,
+"por": "manzanas 314 y 317 de 2024"
+},
+"9": {
+"en": "ci==\"IV\" and pa in (\"341b\",\"341d\",\"346b\")",
+"mueve": 25,
+"dr": 10,
+"por": "parcelas 341b, 341d y 346b de 2024"
+},
+"20": {
+"en": "ci==\"VI\" and pa in (\"577b\",\"577c\")",
+"mueve": 25,
+"dr": 6,
+"por": "parcelas 577b y 577c de 2024"
+},
+"24": {
+"lado": [
+"K",
+"J",
+0,
+[
+5547677.1,
+6199240.0
+],
+[
+5547409.0,
+6201119.5
+]
+],
+"mueve": 0,
+"por": "borde de la parcela 592c sobre la Ruta 41"
+},
+"32": {
+"lado": [
+"A",
+"D",
+33,
+"d",
+"f"
+],
+"mueve": 0,
+"dr": 3,
+"por": "Lado compartido con el plano 94-33-1962"
+},
+"36": {
+"lado": [
+"n1",
+"n2",
+0,
+[
+5549036,
+6180495
+],
+[
+5549613,
+6180871
+]
+],
+"mueve": 0,
+"por": "frente de la parcela 1490a de 2024"
+},
+"38": {
+"en": "ci==\"II\" and pa in (\"113a\",\"113b\",\"113c\",\"113d\",\"113e\")",
+"mueve": 20,
+"dr": 20,
+"por": "parcelas 113a a 113e de 2024"
+},
+"40": {
+"lado": [
+"B",
+"S",
+0,
+[
+5563805,
+6197771
+],
+[
+5562807,
+6196699
+]
+],
+"mueve": 0,
+"por": "límite con la parcela 1610 y plano 94-15-1946 ya ajustado"
+},
+"41": {
+"en": "ci==\"I\" and se==\"B\" and mz==\"120\" and pa in (\"10a\",\"10b\")",
+"mueve": 6,
+"dr": 8,
+"por": "parcelas 10a y 10b de 2024"
+},
+"33": {
+"lado": [
+"d",
+"k",
+0,
+[
+5560723.4,
+6192730
+],
+[
+5560174.4,
+6192161
+]
+],
+"mueve": 0,
+"por": "eje de la calle con la 217b y límite con la 203c, parcelas 203g y 203h de 2024"
+},
+"34": {
+"lado": [
+"a",
+"h",
+0,
+[
+5559644,
+6192659
+],
+[
+5559269,
+6192279
+]
+],
+"mueve": 0,
+"por": "lado oeste de la parcela 217b de 2024 y distancia al plano 94-33-1962"
+},
+"47": {
+"lado": [
+"g",
+"h",
+0,
+[
+5550832.6,
+6188793.5
+],
+[
+5550830.0,
+6188784.6
+]
+],
+"mueve": 2,
+"dr": 3,
+"por": "frente sobre 25 de Mayo, a 23,20 m de la esquina de Avellaneda, y parcela 3p de 2024"
+},
+"49": {
+"en": "ci==\"I\" and se==\"A\" and mz==\"68\" and pa==\"8h\"",
+"con": "8h",
+"mueve": 2,
+"dr": 6,
+"por": "parcela 8h de 2024"
+},
+"43": {
+"lado": [
+"F",
+"E",
+0,
+[
+5548376.2,
+6179278.6
+],
+[
+5549182.5,
+6179799.0
+]
+],
+"mueve": 0,
+"por": "lado sur de la parcela 1503ac de 2024"
+}
+}
