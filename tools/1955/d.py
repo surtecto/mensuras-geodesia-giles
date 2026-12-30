@@ -1,0 +1,15 @@
+from leer import *
+P,p=nuevo()
+MZ='Agrim. Valentín A. Márquez'; FR='Ing. Héctor J. Franco'; MO='Agrim. Toribio J. Mosca'; BO='Agrim. Mario B. Bouilly'
+p(24,'A 189 856,B 316 857,C 726 1196,D 726 1300,G 585 1184,E 726 1563,F 583 1533','A-B 96.93,B-C 511.2,A-G 496.36,G-D 138.55,C-D 76.56,D-E 202.57,F-E 110.96,F-G 265.78','G-A-B 38 14 40,E-F-G 101 53,F-E-D 78 07,D-G-F 51 36',
+'perimetro||A B C D E F G|59810.02;afectada|Camino San Antonio de Areco a San Andrés de Giles|A B C D G|34383.3;lote|85b (puesto caminero)|G D E F|25426.72',rot=-50,col='A-G-D,C-D-E',wh=(1974,1672),
+t='Juana Pichetto de Gazzaniga',f='26 set. 1955',y=1955,pr="Agrim. J. M. D'Risnavarreta (Dirección de Vialidad de Buenos Aires)",o='Desmembración para camino y puesto caminero de la fracción A del plano 94-72-1948',l='Camino San Antonio de Areco a San Andrés de Giles, progresivas km 20,609 a 21,200',sup=59810.02,pd=[783],nm='Circ. II Parc. 85a y 85b',tipo='Afectación vial',obs='Reemplaza al plano 94-31-1954, que fue anulado. El archivo 94-24-1955 es otra copia del mismo plano que figura como 94-29-1955.')
+p(25,'A 518 633,B 917 628,m 923 710,o1 947 1017,c 950 1077,o2 891 1077,s 756 1076,D 551 1074,j 775 712,k 775 859,h 756 859','A-B 18.97,B-m 4,m-o1 14.75,o1-o2 4.07,c-o1 3,c-o2 3,s-o2 6.26,D-s 9.74,A-D 21.29,j-m 7,j-k 7.2,h-k 0.8,h-s 10.36','B-A-D 86 46 30,A-B-m 93 13 30,j-m-o1 93 13 30,m-j-k 95 57,j-k-h 97 33 50,k-h-s 90,A-D-s 94 36 40,h-s-o2 93,o1-c-o2 85 23 20',
+'perimetro|8|A B m o1 o2 s D|403.1;lote|8a|A B m j k h s D|258.14;lote|8b|j m o1 o2 s h k|144.96;ochava|Ochava|o1 c o2|4.49',rot=-18,col='B-m-o1-c,D-s-o2-c',wh=(1376,2000),
+t='Antonio Belgrado y José, Antonio Ricardo Tomás, Erminda Ángela, América Pilar, Humberto Cristo y Francisco Belgrado Cortazo',f='3 jul. 1955',y=1955,pr=MZ,o='Mensura y división de un terreno en 2 lotes',l='Lavalle esquina General Mitre',sup=403.1,pd=[1947],nm='Circ. I Secc. A Mz. 73 Parc. 8a y 8b',tipo='División')
+p(26,'A 477 945,a 512 925,B 1026 549,C 989 953,b 519 947','A-a 3,a-B 61.93,B-C 38.45,b-C 46.25,A-b 3','a-A-b 36 09 40,a-B-C 49 08 10,B-C-b 94 42 10',
+'perimetro|2|a B C b|941;lote|2a|a B C b|941;ochava|Ochava|a A b|2.65',rot=-30,col='A-a-B,A-b-C',wh=(1346,2000),
+t='Antonio Luis y Lucio Otilio Punte',f='1 oct. 1954',y=1955,pr=MZ,o='Mensura de una fracción de terreno',l='Diagonal J. Morgan y avenida Lucas Scully',sup=941,pd=[1494],nm='Circ. I Secc. A Fr. II Mz. 309 Parc. 2a',tipo='Otra')
+p(27,'A 533 933,n 696 942,m 843 947,B 995 955,C 963 1228,t 813 1228,r 665 1228,D 503 1228','A-n 12.97,n-m 11.83,m-B 11.9,D-r 13.01,r-t 11.87,t-C 11.87,A-D 23.45,n-r 22.86,m-t 22.33,B-C 21.8','n-A-D 92 47 30,m-n-r 92 47 30,B-m-t 92 47 30,m-B-C 87 02 30,A-D-r 84 38,n-r-t 84 38,m-t-C 84 38,B-C-t 95 32',
+'perimetro|5|A n m B C t r D|828.47;lote|5c|A n r D|300;lote|5b|n m t r|267.05;lote|5a|m B C t|261.42',rot=70,col='A-n-m-B,D-r-t-C',wh=(1348,2000),
+t='Justa Gregoria Frías',f='2 ago. 1955',y=1955,pr=FR,o='Mensura y división de un lote reservado en 3 lotes',l='Chacabuco entre Sarmiento y Saavedra',sup=828.47,pd=[2304],nm='Circ. I Secc. A Mz. 34 Parc. 5a, 5b y 5c',tipo='División')
