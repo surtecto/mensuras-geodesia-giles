@@ -1,0 +1,35 @@
+from leer import *; P,p=nuevo()
+ov='Agrim. Oscar V. Caminos'; hf='Ing. Héctor J. Franco'
+p(22,'B 634 767,C 926 771,D 922 1013,A 625 1011','B-C 30,C-D 25,A-D 30,A-B 25','A-B-C 89 37,B-C-D 90 23','perimetro||A B C D|749.98;lote|A desmembrar|A B C D|749.98',rot=23,wh=(2000,1627),
+t='Catalina Juana Gallo y Biancotti',f='may. 1950',y=1950,pr='Agrim. Urbano Vicondo',o='Mensura de una fracción a desmembrar',l='Próximo a la estación Cucullú, junto a la escuela, camino de la Ruta 7 a Ruiz',sup=749.98,pd=[726],nm='Circ. IX',tipo='Otra')
+p(23,'a 344 920,b 500 920,c 674 920,d 762 1573,e 588 1573,f 390 1574,g 371 1574','a-b 9.8,b-c 11,g-a 41.95,f-a 41.98,e-b 42.25,d-c 42.2,g-f 0.6,f-e 13,e-d 11','b-a-g 87 07,b-c-d 98 04,c-d-e 82 12,f-g-a 92 37',
+'perimetro||a b c d e f g|950.02;lote|A (2a)|a b e f|477.4;lote|B (2b)|b c d e|460.05;lote|Excedente|a f g|12.57',rot=-3,col='a-b-c,d-e-f-g',wh=(1321,2000),
+t='Pascual Justo Quinteros',f='26 may. 1950',y=1950,pr=hf,o='División en 2 lotes, con excedente',l='Manuel Quintana, entre Maipú y Chacabuco',sup=950.02,pd=[3327],nm='Circ. I Secc. B Mz. 133 Parc. 2a y 2b',tipo='División')
+p(24,'C 470 716,B 1032 711,A 473 1152','C-B 45.2,A-B 56.65,A-C 34.4','A-C-B 89 41,C-A-B 52 55 40,C-B-A 37 23 20','perimetro|1|A B C|777.45;lote|1 (8)|A B C|777.45',rot=12.6,wh=(1255,1999),
+t='Juana Yoly de Carniglia',f='12 may. 1950',y=1950,pr=ov,o='Posesión treintañal',l='Pueblo Solís, manzana M',sup=777.45,nm='Circ. VII Secc. A Mz. 2 Parc. 8',tipo='Otra')
+p(25,'A 401 842,B 912 842,F 924 968,C 935 1094,D 417 1096,E 409 969','A-B 40.8,E-F 41.009,D-C 41.2,A-E 10.05,E-D 10,B-F 10.05,F-C 10','E-A-B 86 33 20,A-B-F 94 35 30,E-D-C 93 24 50,D-C-F 85 26 20',
+'perimetro||A B F C D E|820;lote|A (3)|A B F E|410.03;lote|B (4)|E F C D|409.97',rot=-7,col='A-E-D,B-F-C',wh=(1263,2000),
+t='Modesto Vera',f='30 may. 1950',y=1950,pr=ov,o='División en 2 lotes',l='Lavalle, a 22,45 m de Manuel Quintana',sup=820,pd=[3302],nm='Circ. I Secc. B Mz. 135 Parc. 3 y 4',tipo='División')
+p(26,"D 656 657,D1 678 657,s1 801 657,s2 945 657,s3 1089 657,C1 1210 657,C 1231 657,C2 1233 678,c 1249 945,B2 1266 1209,B 1267 1230,B1 1248 1230,r2 1125 1230,r1 980 1230,A1 711 1231,A 690 1231,A2 689 1210,w 674 945,m1 819 945,m2 963 945,m3 1107 945,D2 657 677",
+'D-D1 3,D-D2 3,D1-s1 18.65,s1-s2 21.65,s2-s3 21.65,s3-C1 18.65,C1-C 3,C-C2 3,D2-w 40.3,w-A2 40.3,C2-c 40.3,c-B2 40.3,B2-B 3,B-B1 3,A-A1 3,A-A2 3,A1-r1 40.3,r1-r2 21.65,r2-B1 18.65,w-m1 21.65,m1-m2 21.65,m2-m3 21.65,m3-c 21.65,s1-m1 43.3,s2-m2 43.3,s3-m3 43.3,m2-r1 43.3,m3-r2 43.3',
+'D1-D-D2 86 48,C1-C-C2 93 12,A1-A-A2 93 12,B1-B-B2 86 48',
+'perimetro||D D1 s1 s2 s3 C1 C C2 c B2 B B1 r2 r1 A1 A A2 w D2|7487.94;lote|1 (7)|w m1 m2 r1 A1 A2|1867.51;lote|2 (1)|D1 s1 m1 w D2|931.5;lote|3 (2)|s1 s2 m2 m1|935.99;lote|4 (3)|s2 s3 m3 m2|935.99;lote|5 (4)|s3 C1 C2 c m3|931.5;lote|6 (5)|m3 c B2 B1 r2|931.5;lote|7 (6)|m2 m3 r2 r1|935.99;afectada|Ochava|A A1 A2|4.49;afectada|Ochava|B B1 B2|4.49;afectada|Ochava|C C1 C2|4.49;afectada|Ochava|D D1 D2|4.49',
+rot=-7.4,col='D-D1-s1-s2-s3-C1-C,A-A1-r1-r2-B1-B,D-D2-w-A2-A,C-C2-c-B2-B,w-m1-m2-m3-c',wh=(2000,1601),
+t='Gavino Di Tata',f='15 may. 1950',y=1950,pr=ov,o='División de una manzana en 7 lotes',l='Manzana entre Urquiza y Rawson',sup=7487.94,nm='Circ. I Secc. C Mz. 261 Parc. 1 a 7',tipo='División')
+p(27,"D 712 584,E 720 584,C' 1276 584,C 1297 584,C'' 1299 606,I 1305 870,B'' 1312 1141,B 1313 1162,B' 1290 1162,G 1019 1165,F 734 1170,A 726 1170,H 1013 873",
+"D-E .93,E-C' 83.37,C'-C 3,C-C'' 3,C''-I 40.3,I-B'' 40.3,B''-B 3,B-B' 3,G-B' 40.3,F-G 42.97,A-F .93,A-D 87.5,F-E 87.492,G-H 43.3,H-I 43.3","A-D-E 88 42 30,C'-C-C'' 91 02 15,D-A-F 90 42 15,B'-B-B'' 89 33,B'-G-H 90 27",
+"perimetro||D E C' C C'' I B'' B B' G F A|7580.95;lote|1 (2a)|E C' C'' I H G F|5620.16;lote|2 (3a)|G H I B'' B'|1870.4;lote|Excedente|D E F A|81.39;afectada|Ochava|C' C C''|4.5;afectada|Ochava|B' B B''|4.5",rot=-6,col="D-E-C'-C,C-C''-I-B''-B,A-F-G-B'-B",wh=(2000,1593),
+t='María de las Nieves Pichetto de Larrosa',f='11 may. 1950',y=1950,pr=ov,o='División en 2 lotes, con excedente',l='San Andrés, entre Belgrano y Bartolomé Mitre',sup=7580.95,pd=[2607],nm='Circ. I Secc. C Mz. 216 Parc. 2a y 3a',tipo='División')
+p(28,'A 207 635,H 1037 639,G 1088 639,F 1137 640,E 1138 775,D 913 775,C 863 775,B 165 773','A-B 68.31,A-H 397.13,B-C 333.52,C-H 105.61,D-G 105.58,H-G 24.22,G-F 23.85,E-F 66.1,C-D 24.22,D-E 106.85','B-A-H 106 29,A-B-C 73 29,A-H-C 38 12,B-C-H 141 50,G-D-E 38 10,D-E-F 89 59',
+'perimetro|Lote 41|A H C B|23890;perimetro|Lote 31|G F E D|4273;afectada|Camino San Antonio de Areco a San Andrés de Giles, lote 41|A H C B|23890;afectada|Camino San Antonio de Areco a San Andrés de Giles, lote 31|G F E D|4273',rot=-77,col='A-H-G-F,B-C-D-E',wh=(1260,2000),
+t='Luis Francisco y Matilde Curotto',f='1950',y=1950,pr='Emilio Pagani (Dirección de Vialidad)',o='Superficie a desmembrar para camino',l='Camino San Antonio de Areco a San Andrés de Giles, junto al ferrocarril',sup=28163,pd=[4497],nm='Circ. II Parc. 118j',tipo='Afectación vial',obs='Los remanentes de los lotes 31 (14 ha 36 a 54 ca) y 41 (5 ha 72 a 26 ca) figuran solo en el croquis de título.')
+p(29,"A 480 887,K 632 889,I 761 890,B' 872 890,B 902 890,B'' 907 919,C 923 1175,H 782 1176,J 655 1177,D 635 1177,E 645 1318,F 512 1319,L 644 960",
+"A-K 18.6,K-I 15.4,I-B' 14,B'-B 3,B-B'' 3,B''-C 31.64,H-C 17,J-H 15.4,D-J 2.24,D-E 17.32,F-E 16.36,A-F 51.96,H-I 34.64,J-L 25.784,K-L 8.9","K-A-F 85 28 20,B'-B-B'' 94 31 40,A-F-E 94 31 40,D-E-F 85 28 20,A-K-L 99 21 50,L-J-H 92 51 35",
+"perimetro||A K I B' B B'' C H J D E F|2043.6;lote|1 (3b)|I B' B'' C H|582.55;lote|2 (3a)|K I H J L|518.91;lote|3 (2a)|A K L J D E F|937.65;afectada|Ochava|B' B B''|4.49",rot=-6.4,col="A-K-I-B'-B,B-B''-C,D-J-H-C",wh=(1261,2000),
+t='Segunda Fortunata Pérez de Castro, Ricardo Carmen Castro y Ángel Antonio Brandán',f='26 abr. 1950',y=1950,pr=ov,o='División en 3 lotes',l='Esquina de Juan B. Etcheverry',sup=2043.6,pd=[3998],nm='Circ. I Secc. C Mz. 281 Parc. 2a, 3a y 3b',tipo='División')
+p(30,"C 380 615,B 904 618,A' 914 1111,A 914 1153,A'' 879 1151,D 398 1123","C-B 41.2,A'-B 39,A-A' 3,A-A'' 3,D-A'' 37.3,D-C 40.3","D-C-B 87 10,C-B-A' 91 26 25,C-D-A'' 95 18 10,A'-A-A'' 86 05 25",
+"perimetro||C B A' A A'' D|1673.54;lote|Posesión|C B A' A'' D|1669.05;afectada|Ochava|A A' A''|4.49",rot=-6,col="B-A'-A,D-A''-A",wh=(1255,1999),
+t='Ramón Sobot',f='12 may. 1950',y=1950,pr=ov,o='Posesión treintañal',l='Esquina de Urquiza y San Lorenzo',sup=1673.54,nm='Circ. I Secc. B Mz. 137',tipo='Otra')
+p(31,'D 377 685,C 1503 676,B 1634 1215,G 1155 1225,A 985 1228,E 394 701,F 1139 703','D-E 14.05,D-C 893.662,B-C 442.07,G-B 380.309,A-G 133.6,E-A 632.55,E-F 595.2,G-F 413.2','C-D-E 42 13 15,D-C-B 102 57 05,C-B-G 77 25 25,B-A-E 137 24 15,A-E-F 41 09 58,E-F-G 91 59 40',
+'perimetro|A|D C B G A E|304963.1;lote|A1 (183a)|A G F E|151489.64;lote|A2 (183b)|G B C D E F|153473.46',rot=-28.5,col='D-E-A,A-G-B',wh=(2000,1610),
+t='César Nascimbene',f='24 may. 1950',y=1950,pr=ov,o='División del lote A en 2 lotes',l='Camino general de San Andrés de Giles a Mercedes',sup=304963.1,pd=[1233],nm='Circ. II Parc. 183a y 183b',tipo='División')

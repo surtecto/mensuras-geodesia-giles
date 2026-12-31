@@ -1,0 +1,231 @@
+{
+ "1": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5554106.7,
+    6183758.4
+   ],
+   [
+    5555269,
+    6181676.3
+   ]
+  ],
+  "por": "Nomenclatura sellada: los lotes son las parcelas 1262a a 1262f"
+ },
+ "2": {
+  "lado": [
+   "B",
+   "A",
+   0,
+   [
+    5550316.6,
+    6187703.1
+   ],
+   [
+    5550388.6,
+    6187643.7
+   ]
+  ],
+  "por": "Nomenclatura sellada: los lotes son las parcelas 125c a 125j",
+  "mueve": 2
+ },
+ "5": {
+  "lado": [
+   "a0",
+   "a4",
+   0,
+   [
+    5542783.7,
+    6188894.9
+   ],
+   [
+    5541644.2,
+    6187645.4
+   ]
+  ],
+  "por": "Nomenclatura sellada: el lote 9 es la parcela 463i y la ruta queda al sur",
+  "mueve": 8
+ },
+ "9": {
+  "lado": [
+   "D",
+   "A",
+   0,
+   [
+    5552563.3,
+    6186725.0
+   ],
+   [
+    5552269.1,
+    6186065.9
+   ]
+  ],
+  "mueve": 0,
+  "por": "Nomenclatura sellada: Quinta 2, los lotes son las parcelas 1 a 31, con las mismas medidas"
+ },
+ "11": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5551126.3,
+    6189540.8
+   ],
+   [
+    5551144.35,
+    6189525.8
+   ]
+  ],
+  "por": "Esquina de Scully y Maipú: manzana 4, con el mismo frente que las parcelas 2e y 2f",
+  "mueve": 2
+ },
+ "12": {
+  "lado": [
+   "H",
+   "E",
+   0,
+   [
+    5552270.5,
+    6187118.3
+   ],
+   [
+    5552381.9,
+    6187019.8
+   ]
+  ],
+  "por": "Quinta 12, lote 8: lindero con Francisco Paulino y mismo contorno que la parcela 8b"
+ },
+ "16": {
+  "lado": [
+   "E",
+   "D",
+   0,
+   [
+    5550853.3,
+    6188869.5
+   ],
+   [
+    5550861.1,
+    6188896.4
+   ]
+  ],
+  "por": "Partida 2550: frente a Espil de las parcelas 3b y 3d",
+  "mueve": 1.5
+ },
+ "22": {
+  "lado": [
+   "B",
+   "C",
+   0,
+   [
+    5558887.8,
+    6188646.1
+   ],
+   [
+    5558913.6,
+    6188661.5
+   ]
+  ],
+  "por": "Partida 726: esquina de caminos de la parcela 917g",
+  "mueve": 0
+ },
+ "28": {
+  "lado": [
+   "A",
+   "H",
+   0,
+   [
+    5548884.4,
+    6189925.0
+   ],
+   [
+    5548957.0,
+    6189542.0
+   ]
+  ],
+  "mueve": 0,
+  "por": "Lote 41: el lado mide 397 m entre el ferrocarril y la calle, igual que el borde este de la parcela 118j"
+ },
+ "30": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5551229.7,
+    6188261.3
+   ],
+   [
+    5551240.9,
+    6188300.4
+   ]
+  ],
+  "por": "Esquina de Urquiza y San Lorenzo: manzana 137, parcelas 7a a 7d",
+  "mueve": 2
+ },
+ "35": {
+  "lado": [
+   "B",
+   "A",
+   0,
+   [
+    5548937.6,
+    6189918.0
+   ],
+   [
+    5549013.6,
+    6189497.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "Esquina del ferrocarril y la calle existente, frente al 94-28-1950; borde oeste de la manzana 1c"
+ },
+ "60": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5551516.6,
+    6187730.6
+   ],
+   [
+    5551592.6,
+    6187701.5
+   ]
+  ],
+  "mueve": 1,
+  "por": "Igual que el 94-18-1949, al que anula"
+ },
+ "43": {
+  "en": "ci=='XIII' and r==1663",
+  "mueve": 15,
+  "por": "Nomenclatura sellada: las parcelas 1663b, 1663c, 1663e y 1663f de hoy"
+ },
+ "56": {
+  "en": "ci=='I' and mz=='79' and pa in ['3','4']",
+  "mueve": 3,
+  "por": "Lindero con el 94-38-1950 (parcelas 5 y 6); esquina de 9 de Julio y General Mitre"
+ },
+ "40": {
+  "lado": [
+   "4",
+   "11",
+   0,
+   [
+    5533210.438,
+    6170563.015
+   ],
+   [
+    5534193.843231006,
+    6170517.665227557
+   ]
+  ],
+  "mueve": 0,
+  "por": "Es el lote A del plano 94-11-1949"
+ }
+}

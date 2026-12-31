@@ -1,0 +1,266 @@
+{
+ "6": {
+  "lado": [
+   "G",
+   "K",
+   0,
+   [
+    5555085,
+    6207575
+   ],
+   [
+    5555320,
+    6207535
+   ]
+  ],
+  "mueve": 0,
+  "dr": 1,
+  "por": "borde norte de la parcela 662a, partida 3997, con la franja ya descontada"
+ },
+ "7": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5557336,
+    6197773
+   ],
+   [
+    5557366,
+    6197738
+   ]
+  ],
+  "mueve": 1,
+  "dr": 1,
+  "por": "parcela 17 de la manzana 9a"
+ },
+ "8": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5545801,
+    6185108
+   ],
+   [
+    5545837,
+    6185074
+   ]
+  ],
+  "mueve": 1,
+  "dr": 1,
+  "por": "parcela 469b, frente al camino"
+ },
+ "9": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5550287,
+    6187218
+   ],
+   [
+    5550324.1,
+    6187184.5
+   ]
+  ],
+  "mueve": 0,
+  "dr": 1,
+  "por": "esquina norte de la parcela 180j, partida 4552"
+ },
+ "11": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5554139,
+    6192422
+   ],
+   [
+    5554182.8,
+    6192381
+   ]
+  ],
+  "mueve": 0,
+  "dr": 1,
+  "por": "lindero entre 279b y 280a, frente al camino"
+ },
+ "12": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5554139,
+    6192422
+   ],
+   [
+    5554182.8,
+    6192381
+   ]
+  ],
+  "mueve": 0,
+  "dr": 1,
+  "por": "lindero entre 279b y 280a, frente al camino"
+ },
+ "13": {
+  "lado": [
+   "A",
+   "o",
+   0,
+   [
+    5550317,
+    6187703
+   ],
+   [
+    5550389,
+    6187644
+   ]
+  ],
+  "mueve": 1,
+  "dr": 1,
+  "por": "lindero norte de las parcelas 126a y 126d"
+ },
+ "16": {
+  "lado": [
+   "G",
+   "F",
+   0,
+   [
+    5534918,
+    6192457
+   ],
+   [
+    5535397,
+    6192933
+   ]
+  ],
+  "mueve": 0,
+  "dr": 1,
+  "por": "lados de 768k y 768c, partida 380"
+ },
+ "17": {
+  "lado": [
+   "h",
+   "H",
+   0,
+   [
+    5547872.5,
+    6187168
+   ],
+   [
+    5548341,
+    6186757
+   ]
+  ],
+  "mueve": 0,
+  "dr": 1,
+  "por": "lindero entre 451s, 451y y 451ac"
+ },
+ "10": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5547969,
+    6187219
+   ],
+   [
+    5548417,
+    6186841
+   ]
+  ],
+  "mueve": 0,
+  "dr": 1,
+  "por": "lindero entre 451s, 451y y 451ac"
+ },
+ "28": {
+  "lado": [
+   "I",
+   "Q",
+   0,
+   [
+    5555788,
+    6207863
+   ],
+   [
+    5555830,
+    6207999
+   ]
+  ],
+  "mueve": 0,
+  "dr": 1,
+  "por": "esquina de la parcela 659p sobre la calle cedida"
+ },
+ "30": {
+  "lado": [
+   "C",
+   "c4",
+   0,
+   [
+    5541418,
+    6192461
+   ],
+   [
+    5542256,
+    6191663
+   ]
+  ],
+  "mueve": 0,
+  "dr": 1,
+  "por": "fondo de las parcelas 1818f a 1818i, partida 1204"
+ },
+ "24": {
+  "lado": [
+   "v0",
+   "v1",
+   0,
+   [
+    5553961.1,
+    6187078.5
+   ],
+   [
+    5555283.1,
+    6186668.2
+   ]
+  ],
+  "mueve": 1,
+  "dr": 1,
+  "por": "calce de los lotes con sus parcelas 2024"
+ },
+ "34": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5550334.9,
+    6195964.4
+   ],
+   [
+    5551261.2,
+    6195108.7
+   ]
+  ],
+  "mueve": 1,
+  "dr": 1,
+  "por": "calce de los lotes con sus parcelas 2024"
+ },
+ "33": {
+  "lado": [
+   "A",
+   "B",
+   3,
+   "x1",
+   "x2"
+  ],
+  "mueve": 0,
+  "dr": 1,
+  "por": "es el lote 2117p del plano 94-3-1956"
+ }
+}

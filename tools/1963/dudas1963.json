@@ -1,0 +1,43 @@
+{
+ "cert": {
+  "1": "la franja del ferrocarril mide hoy unos 215 m contra 114 del plano",
+  "8": "la 1543 de hoy es 25 a 40 m más ancha y la división no coincide; se ató al lado oeste",
+  "24": "se ató al borde de 1418a y 1419b sobre el camino a Mercedes, encaja a unos 3 m",
+  "28": "las cuatro parcelas del plano hoy son dos (1517n y 1517m) y la calle no coincide del todo",
+  "34": "triángulo atado al cruce de la 1389 y la 1394, con el borde de hoy corrido",
+  "35": "triángulo atado a la esquina de la 1461d; la calle mide hoy unos 36 m y el plano dice 10",
+  "49": "triángulo atado a la esquina de la 1461d; la calle mide hoy unos 36 m y el plano dice 10",
+  "50": "triángulo atado a la punta sur de la 182a",
+  "47": "la 1042d de hoy es mucho más grande que la del plano; se ató al borde de la Ruta 7",
+  "62": "hay unos 14 m menos entre la calle y la 1503ac que los que suman este plano y el 94-12-1963; el límite común queda superpuesto",
+  "73": "franja atada al borde de la 14b; la fracción sur cae hoy sobre 13b y 14c",
+  "77": "franja atada al frente de las parcelas 9 y 10 sobre la ruta",
+  "78": "franja atada al frente de las parcelas 4 y 5 sobre la ruta",
+  "79": "franja atada a la esquina este de la 1016b",
+  "80": "franja atada al borde sur de la 1043a, que hoy figura sin descontarla",
+  "81": "franja atada al borde norte de la ruta; las parcelas 1063a, b y c hoy son otras (1040c, 1041e y 1041g)"
+ },
+ "obs": {
+  "7": "El sello de anulado casi no se lee.",
+  "21": "Las medidas de la 631bb no dan la superficie escrita por 0,4 %.",
+  "34": "Las parcelas de 2024 no descuentan el triángulo de visibilidad.",
+  "35": "Las parcelas de 2024 no descuentan el triángulo de visibilidad.",
+  "49": "Las parcelas de 2024 no descuentan el triángulo de visibilidad.",
+  "50": "Las parcelas de 2024 no descuentan el triángulo de visibilidad.",
+  "45": "El lado I-H se lee mal; se tomó 2,85 m.",
+  "57": "La calle a librar de 7,50 m queda dentro de la calle de hoy. Hoy es la 631ae, junto con parte del plano 94-59-1963.",
+  "58": "La calle a librar de 7,50 m queda dentro de la calle de hoy. Hoy son 631bg y 631bh.",
+  "59": "La calle a librar de 7,50 m queda dentro de la calle de hoy. Hoy son la 631bf y parte de la 631ae.",
+  "63": "Balance borroso; la superficie de la 4c se leyó como 254,32 m², que es la que cierra con las medidas.",
+  "69": "La reserva para ampliar la calle queda dentro de los lotes.",
+  "74": "La superficie de la carátula incluye la ochava.",
+  "72": "La división entre 4a y 4b se corrió hasta la de hoy: la 4a queda 25 m² más grande que en el plano.",
+  "73": "Afectación para la Ruta 7: se dibuja solo la franja, atada al frente de las parcelas de 2024.",
+  "77": "Afectación para la Ruta 7: se dibuja solo la franja, atada al frente de las parcelas de 2024.",
+  "78": "Afectación para la Ruta 7: se dibuja solo la franja, atada al frente de las parcelas de 2024. Las parcelas de hoy no la descuentan.",
+  "79": "Afectación para la Ruta 7: se dibuja solo la franja, atada al frente de las parcelas de 2024.",
+  "80": "Afectación para la Ruta 7: se dibuja solo la franja, atada al frente de las parcelas de 2024.",
+  "81": "Afectación para la Ruta 7: se dibuja solo la franja, atada al frente de las parcelas de 2024."
+ },
+ "sin": {}
+}

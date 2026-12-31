@@ -1,0 +1,340 @@
+{
+ "1": {
+  "lado": [
+   "D",
+   "A",
+   0,
+   [
+    5543094.0,
+    6177139.7
+   ],
+   [
+    5543562.9,
+    6176399.6
+   ]
+  ],
+  "mueve": 0,
+  "por": "límite de la parcela 2027b con la 2026a de 2024"
+ },
+ "8": {
+  "lado": [
+   "B",
+   "A",
+   0,
+   [
+    5566537.0,
+    6201988.1
+   ],
+   [
+    5566149.7,
+    6201576.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "lado oeste de la parcela 1543a de 2024 y esquina de la 1542 con la 1539a"
+ },
+ "23": {
+  "en": "ci==\"I\" and se==\"A\" and mz==\"91\" and pa==\"4a\"",
+  "mueve": 6,
+  "dr": 6,
+  "por": "parcela 4a de 2024"
+ },
+ "24": {
+  "lado": [
+   "B",
+   "Q",
+   0,
+   [
+    5551379.6,
+    6181391.8
+   ],
+   [
+    5551376.1,
+    6181105.7
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde del camino sobre las parcelas 1418a y 1419b, y lado norte de la 1440a prolongado"
+ },
+ "34": {
+  "lado": [
+   "C",
+   "B",
+   0,
+   [
+    5551216.0,
+    6182386.3
+   ],
+   [
+    5551503.2,
+    6182580.5
+   ]
+  ],
+  "mueve": 0,
+  "por": "cruce de la calle entre 1389 y 1394 con el camino a Mercedes, de 70 m de ancho desde la 1414"
+ },
+ "35": {
+  "lado": [
+   "K",
+   "R",
+   0,
+   [
+    5551709.0,
+    6179482.7
+   ],
+   [
+    5551718.1,
+    6179445.9
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde del camino en la esquina de la 1461d con la calle"
+ },
+ "49": {
+  "lado": [
+   "N",
+   "S",
+   0,
+   [
+    5551709.0,
+    6179482.7
+   ],
+   [
+    5551664.6,
+    6179660.8
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde del camino en la esquina de la 1461d con la calle"
+ },
+ "50": {
+  "lado": [
+   "I",
+   "J",
+   0,
+   [
+    5551150.5,
+    6185432.7
+   ],
+   [
+    5551131.5,
+    6185637.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "punta sur de la parcela 182a, entre el camino y la calle, frente a la 193"
+ },
+ "47": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5559312.1,
+    6183494.1
+   ],
+   [
+    5558773.2,
+    6183764.9
+   ]
+  ],
+  "mueve": 3,
+  "por": "borde de la Ruta 7 en las parcelas 1042b y 1042c"
+ },
+ "38": {
+  "en": "ci==\"I\" and se==\"B\" and mz==\"148\" and pa in [\"5a\",\"5b\"]",
+  "mueve": 6,
+  "por": "parcelas 5a y 5b de 2024"
+ },
+ "41": {
+  "en": "ci==\"I\" and se==\"A\" and mz==\"71\" and pa in [\"5a\",\"5b\",\"5c\"]",
+  "mueve": 6,
+  "por": "parcelas 5a, 5b y 5c de 2024"
+ },
+ "45": {
+  "en": "ci==\"I\" and se==\"A\" and mz==\"96\" and pa in [\"6c\",\"7b\"]",
+  "mueve": 6,
+  "por": "esquina de Avellaneda y Maipú, parcelas 6c y 7b de 2024"
+ },
+ "31": {
+  "en": "ci==\"I\" and se==\"D\" and qt==\"8\" and pa in [\"19a\",\"19b\",\"19c\",\"19d\"]",
+  "mueve": 20,
+  "por": "parcelas 19a a 19d de la quinta 8 de 2024"
+ },
+ "57": {
+  "lado": [
+   "B",
+   "A",
+   0,
+   [
+    5550752.0,
+    6195617.1
+   ],
+   [
+    5551151.6,
+    6195252.9
+   ]
+  ],
+  "mueve": 0,
+  "por": "calle entre la 631c y la 631a, desde el camino a Vagues: los tres planos (57, 58 y 59) suman 1.372 m y los bordes de 631bg, 631bf y 631ae dan 1.369"
+ },
+ "58": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5551765.8,
+    6194697.8
+   ],
+   [
+    5551423.5,
+    6195005.2
+   ]
+  ],
+  "mueve": 0,
+  "por": "calle entre la 631c y la 631a, desde el camino a Vagues: los tres planos (57, 58 y 59) suman 1.372 m y los bordes de 631bg, 631bf y 631ae dan 1.369"
+ },
+ "59": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5551423.5,
+    6195005.2
+   ],
+   [
+    5551149.3,
+    6195255.1
+   ]
+  ],
+  "mueve": 0,
+  "por": "calle entre la 631c y la 631a, desde el camino a Vagues: los tres planos (57, 58 y 59) suman 1.372 m y los bordes de 631bg, 631bf y 631ae dan 1.369"
+ },
+ "62": {
+  "lado": [
+   "G",
+   "D",
+   0,
+   [
+    5548829.9,
+    6179803.6
+   ],
+   [
+    5549089.7,
+    6179969.7
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde norte de la 1503ac de 2024, que es el límite de la 1491k anexada; sigue a los planos 94-12-1963 y 94-43-1962"
+ },
+ "69": {
+  "en": "ci==\"XIV\" and pa in [\"1871a\",\"1874a\",\"1875a\"]",
+  "dr": 30,
+  "mueve": 15,
+  "por": "parcelas 1871a, 1874a y 1875a de 2024"
+ },
+ "73": {
+  "lado": [
+   "B",
+   "C",
+   0,
+   [
+    5553358.1,
+    6187237.6
+   ],
+   [
+    5553458.2,
+    6187218.6
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde sur de la 14b de 2024, que ya descuenta la franja"
+ },
+ "77": {
+  "lado": [
+   "A",
+   "C",
+   0,
+   [
+    5556517.7,
+    6185413.5
+   ],
+   [
+    5556619.5,
+    6185248.4
+   ]
+  ],
+  "mueve": 0,
+  "por": "frente a la ruta de las parcelas 9 y 10 de la chacra 9"
+ },
+ "78": {
+  "lado": [
+   "A",
+   "C",
+   0,
+   [
+    5553978.4,
+    6187040.1
+   ],
+   [
+    5554169.8,
+    6186982.0
+   ]
+  ],
+  "mueve": 0,
+  "por": "frente a la ruta de las parcelas 4 y 5, que en 2024 no descuentan la franja"
+ },
+ "79": {
+  "lado": [
+   "B",
+   "A",
+   0,
+   [
+    5560294.2,
+    6182716.5
+   ],
+   [
+    5560307.6,
+    6182724.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "esquina este de la 1016b de 2024; el costado mide lo mismo que en el plano, 96,69 m"
+ },
+ "80": {
+  "lado": [
+   "D",
+   "B",
+   0,
+   [
+    5559348.3,
+    6183472.1
+   ],
+   [
+    5559898.9,
+    6183192.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde sur de la 1043a de 2024, que no descuenta la franja"
+ },
+ "81": {
+  "lado": [
+   "J",
+   "H",
+   0,
+   [
+    5558773.2,
+    6183764.9
+   ],
+   [
+    5558410.0,
+    6183917.2
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde norte de la Ruta 7 en las parcelas 1040c, 1041e y 1041g de 2024"
+ }
+}
