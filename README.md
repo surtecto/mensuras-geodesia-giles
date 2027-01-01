@@ -2,7 +2,7 @@
 
 SIG web de las mensuras de la Dirección de Geodesia de la Provincia de Buenos Aires para el partido 94, año por año desde 1945, sobre el parcelario completo de 2024.
 
-**Cargado hasta ahora: 1945 a 1951, 1953 a 1957, 1961 a 1963, 1968 a 1972, 1977 a 1982 y 1991 a 2005.**
+**Cargado hasta ahora: 1945 a 1951, 1953 a 1957, 1961 a 1964, 1968 a 1972, 1977 a 1983 y 1991 a 2005.**
 
 | Año | Planos | Firmes | Aproximadas | Sin ubicar | Números que faltan en la carpeta de origen |
 |---|---|---|---|---|---|
@@ -21,6 +21,7 @@ SIG web de las mensuras de la Dirección de Geodesia de la Provincia de Buenos A
 | 1961 | 84 | 66 | 18 | 0 | 3, 13, 26, 43, 61, 77, 82 y 85 |
 | 1962 | 45 | 37 | 8 | 0 | 14, 17, 21 y 22 |
 | 1963 | 77 | 61 | 16 | 0 | 2, 3, 26 y 48 |
+| 1964 | 84 | 43 | 41 | 0 | ninguno |
 | 1968 | 57 | 51 | 6 | 0 | 11, 22 y 48 |
 | 1969 | 43 | 35 | 8 | 0 | 4 y 23 |
 | 1970 | 50 | 42 | 8 | 0 | 1, 9 y 18 |
@@ -32,6 +33,7 @@ SIG web de las mensuras de la Dirección de Geodesia de la Provincia de Buenos A
 | 1980 | 34 | 30 | 4 | 0 | 3, 10, 11, 24, 32 y 35 |
 | 1981 | 30 | 26 | 4 | 0 | ninguno |
 | 1982 | 28 | 24 | 4 | 0 | 6 y 8 |
+| 1983 | 17 | 10 | 7 | 0 | 2, 4, 7, 19 y 20 |
 | 1991 | 25 | 11 | 14 | 0 | 10, 11, 19 y 24 |
 | 1992 | 15 | 14 | 1 | 0 | 1, 4, 5, 6, 9 y 14 |
 | 1993 | 15 | 13 | 2 | 0 | 2 y 5 |

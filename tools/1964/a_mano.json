@@ -1,0 +1,750 @@
+{
+ "10": {
+  "lado": [
+   "H",
+   "D",
+   0,
+   [
+    5556306.2,
+    6185756.6
+   ],
+   [
+    5556401.3,
+    6185602.5
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "23": {
+  "lado": [
+   "C",
+   "D",
+   0,
+   [
+    5554492.0,
+    6186941.1
+   ],
+   [
+    5554588.2,
+    6186911.8
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "30": {
+  "lado": [
+   "C",
+   "D",
+   0,
+   [
+    5554588.2,
+    6186911.8
+   ],
+   [
+    5554683.3,
+    6186882.9
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "31": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5554561.9,
+    6186833.6
+   ],
+   [
+    5554658.2,
+    6186802.5
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "32": {
+  "lado": [
+   "B",
+   "C",
+   0,
+   [
+    5554192.9,
+    6187032.8
+   ],
+   [
+    5554286.5,
+    6187003.1
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "33": {
+  "lado": [
+   "B",
+   "C",
+   0,
+   [
+    5555202.5,
+    6186736.0
+   ],
+   [
+    5555345.7,
+    6186706.5
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "21": {
+  "lado": [
+   "C",
+   "D",
+   0,
+   [
+    5555092.9,
+    6186758.7
+   ],
+   [
+    5555202.5,
+    6186736.0
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "34": {
+  "lado": [
+   "E",
+   "A",
+   0,
+   [
+    5553521.9,
+    6187230.6
+   ],
+   [
+    5553984.5,
+    6187098.7
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "24": {
+  "lado": [
+   "C",
+   "D",
+   0,
+   [
+    5556060.4,
+    6186153.3
+   ],
+   [
+    5556073.9,
+    6186130.9
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "25": {
+  "lado": [
+   "C",
+   "D",
+   0,
+   [
+    5556046.8,
+    6186175.8
+   ],
+   [
+    5556060.4,
+    6186153.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "35": {
+  "lado": [
+   "C",
+   "D",
+   0,
+   [
+    5556221.2,
+    6185894.2
+   ],
+   [
+    5556255.3,
+    6185839.1
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "36": {
+  "lado": [
+   "C",
+   "D",
+   0,
+   [
+    5556255.3,
+    6185839.1
+   ],
+   [
+    5556306.2,
+    6185756.6
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "20": {
+  "lado": [
+   "E",
+   "D",
+   0,
+   [
+    5550363.4,
+    6187971.8
+   ],
+   [
+    5550379.9,
+    6187968.1
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que todavía no descuenta la franja"
+ },
+ "26": {
+  "lado": [
+   "c1",
+   "e4",
+   0,
+   [
+    5550148.7,
+    6188021.4
+   ],
+   [
+    5550363.4,
+    6187971.8
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que todavía no descuenta la franja"
+ },
+ "13": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5554884.0,
+    6186794.5
+   ],
+   [
+    5554980.1,
+    6186765.4
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que todavía no descuenta la franja"
+ },
+ "27": {
+  "lado": [
+   "O",
+   "R",
+   0,
+   [
+    5551090.0,
+    6179067.6
+   ],
+   [
+    5551270.5,
+    6178764.8
+   ]
+  ],
+  "mueve": 0,
+  "por": "lado sudoeste de la 1445k de 2024"
+ },
+ "11": {
+  "lado": [
+   "F",
+   "D",
+   0,
+   [
+    5554867.9,
+    6186747.4
+   ],
+   [
+    5555065.4,
+    6186686.1
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "12": {
+  "lado": [
+   "E",
+   "H",
+   0,
+   [
+    5556081.6,
+    6186118.1
+   ],
+   [
+    5556135.5,
+    6186028.1
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "22": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5549230.5,
+    6187932.0
+   ],
+   [
+    5549246.0,
+    6187917.5
+   ]
+  ],
+  "mueve": 0,
+  "por": "esquina sur de la 179h de 2024 (vértice G), a 224,50 m por el límite con la 179m"
+ },
+ "19": {
+  "lado": [
+   "d",
+   "e",
+   0,
+   [
+    5556644.2,
+    6201740.9
+   ],
+   [
+    5556511.5,
+    6201553.5
+   ]
+  ],
+  "mueve": 0,
+  "por": "terreno: puente del camino, unión del arroyo con su afluente y arboleda, vistos en la imagen satelital; la 688b y la 688c de 2024 tienen otra forma"
+ },
+ "39": {
+  "lado": [
+   "A",
+   "C",
+   0,
+   [
+    5555920.3,
+    6186386.8
+   ],
+   [
+    5555790.419851699,
+    6186524.900410851
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "42": {
+  "lado": [
+   "D",
+   "F",
+   0,
+   [
+    5554673.3,
+    6186810.1
+   ],
+   [
+    5554867.9,
+    6186747.4
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "43": {
+  "lado": [
+   "B",
+   "C",
+   0,
+   [
+    5554286.5,
+    6187003.1
+   ],
+   [
+    5554381.2,
+    6186973.2
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "44": {
+  "lado": [
+   "B",
+   "J",
+   0,
+   [
+    5554166.0,
+    6186963.5
+   ],
+   [
+    5554561.9,
+    6186833.6
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "37": {
+  "lado": [
+   "A",
+   "C",
+   0,
+   [
+    5560333.2,
+    6182726.3
+   ],
+   [
+    5559901.17,
+    6183157.51
+   ]
+  ],
+  "mueve": 0,
+  "por": "esquina firme de la 1017c y alambrado actual de la ruta, visto en la imagen satelital"
+ },
+ "47": {
+  "lado": [
+   "P",
+   "S",
+   0,
+   [
+    5551141.8,
+    6187969.0
+   ],
+   [
+    5551115.9,
+    6187886.0
+   ]
+  ],
+  "mueve": 0,
+  "por": "lado oeste de las parcelas 2b a 2m de 2024"
+ },
+ "48": {
+  "lado": [
+   "P",
+   "T",
+   0,
+   [
+    5550937.4,
+    6188214.4
+   ],
+   [
+    5550924.9,
+    6188174.4
+   ]
+  ],
+  "mueve": 0,
+  "por": "lado oeste de las parcelas 158/4a y 4b de 2024"
+ },
+ "49": {
+  "lado": [
+   "f",
+   "c",
+   0,
+   [
+    5555577.934373669,
+    6178592.214607938
+   ],
+   [
+    5555123.665626332,
+    6178308.685392062
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la 1377b de 2024 sobre la calle del límite"
+ },
+ "54": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5560796.3,
+    6182167.0
+   ],
+   [
+    5560852.5,
+    6182106.7
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que todavía no descuenta la franja"
+ },
+ "62": {
+  "lado": [
+   "a",
+   "F",
+   0,
+   [
+    5549976.65,
+    6188018.91
+   ],
+   [
+    5550225.83,
+    6187956.36
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la ruta en el plano 94-47-1948"
+ },
+ "65": {
+  "lado": [
+   "F",
+   "E",
+   0,
+   [
+    5553141.7,
+    6187245.7
+   ],
+   [
+    5553349.51,
+    6187203.23
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la 13b de 2024 sobre la ruta, que todavía no descuenta la franja"
+ },
+ "66": {
+  "lado": [
+   "A",
+   "B",
+   0,
+   [
+    5551963.9,
+    6187577.9
+   ],
+   [
+    5552044.6,
+    6187547.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la manzana de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "53": {
+  "lado": [
+   "F",
+   "E",
+   0,
+   [
+    5550444.430482,
+    6187759.231420999
+   ],
+   [
+    5550711.7,
+    6187512.3
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde sudoeste de las parcelas 121u a 121ab de 2024, desde la esquina sur"
+ },
+ "63": {
+  "lado": [
+   "S",
+   "M",
+   0,
+   [
+    5549867.42,
+    6187865.94
+   ],
+   [
+    5549997.04,
+    6187729.38
+   ]
+  ],
+  "mueve": 0,
+  "por": "límite común con el 94-71-1964"
+ },
+ "67": {
+  "lado": [
+   "D",
+   "H",
+   0,
+   [
+    5553649.6,
+    6187124.8
+   ],
+   [
+    5553969.75,
+    6187024.28
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "70": {
+  "lado": [
+   "A",
+   "H",
+   0,
+   [
+    5563743.7,
+    6191687.8
+   ],
+   [
+    5564269.62,
+    6191997.74
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde sur de la 380f de 2024, desde su extremo oeste"
+ },
+ "71": {
+  "lado": [
+   "H",
+   "I",
+   0,
+   [
+    5549950.11,
+    6187552.94
+   ],
+   [
+    5550119.3,
+    6187247.6
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde oeste de la 124f de 2024, desde el camino general"
+ },
+ "73": {
+  "lado": [
+   "C",
+   "M",
+   0,
+   [
+    5549976.44,
+    6188018.96
+   ],
+   [
+    5550112.49,
+    6187889.98
+   ]
+  ],
+  "mueve": 0,
+  "por": "límite común con el 94-62-1964"
+ },
+ "74": {
+  "lado": [
+   "G",
+   "E",
+   0,
+   [
+    5539686.3,
+    6179629.4
+   ],
+   [
+    5539741.8,
+    6179579.4
+   ]
+  ],
+  "mueve": 0,
+  "por": "frente de la 2019b de 2024 sobre el camino"
+ },
+ "76": {
+  "lado": [
+   "A",
+   "D",
+   0,
+   [
+    5560893.5,
+    6182042.6
+   ],
+   [
+    5560908.2,
+    6182026.7
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "78": {
+  "lado": [
+   "D",
+   "C",
+   0,
+   [
+    5560879.3,
+    6182057.7
+   ],
+   [
+    5560893.5,
+    6182042.6
+   ]
+  ],
+  "mueve": 0,
+  "por": "borde de la parcela de 2024 sobre la ruta, que ya descuenta la franja"
+ },
+ "79": {
+  "lado": [
+   "m",
+   "q",
+   0,
+   [
+    5551408.8,
+    6189459.4
+   ],
+   [
+    5551384.9,
+    6189433.0
+   ]
+  ],
+  "mueve": 0,
+  "por": "límite entre la 3a y la 5a de 2024, que formaron estas dos partes"
+ },
+ "83": {
+  "lado": [
+   "E",
+   "M",
+   0,
+   [
+    5549258.0,
+    6187985.5
+   ],
+   [
+    5549351.31,
+    6188035.8
+   ]
+  ],
+  "mueve": 0,
+  "por": "lado E-A del mismo lote en el plano 94-60-1961"
+ },
+ "84": {
+  "lado": [
+   "E",
+   "D",
+   0,
+   [
+    5540403.69,
+    6186917.32
+   ],
+   [
+    5540850.4,
+    6186474.4
+   ]
+  ],
+  "mueve": 0,
+  "por": "límite con la 490c de 2024, desde la esquina sur"
+ }
+}
