@@ -1,0 +1,31 @@
+from leer import *; P,p=nuevo()
+ov='Agrim. Oscar V. Caminos'; hf='Ing. Héctor J. Franco'; mb='Agrim. Mario B. Bouilly'
+p(19,'H 911 841,J 1147 844,K 1144 799,L 1166 799,D 1132 561,C 1351 560,B 1389 1022,G 1187 1021,I 927 1020','I-G 15.4,G-B 12.15,I-B 27.55,B-C 27.95,D-C 13,K-D 14.4,J-K 2.15,K-L 0.951,G-L 13.311,H-J 15.15,I-H 11.103','G-I-H 95 28,I-H-J 84 38,K-D-C 88 09,D-C-B 95 58,C-B-G 84 59,I-G-L 83 15',
+'perimetro||H J K D C B G I|527.825;lote|2a|I G L K J H|171.387;lote|2b|G B C D K L|356.438',rot=-10,wh=(2000,1618),col='I-G-B',
+t='Angélica, Juan, José, Alberto y Oscar De Paola y Bocconi, y Antonio Lorenzo De Paola',f='4 abr. 1951',y=1951,pr=ov,o='Subdivisión del lote 2 en 2 lotes',l='Carlos Pellegrini, cerca de Felipe S. Espil',sup=527.825,pd=[2315,2316],nm='Circ. I Secc. B Mz. 108',tipo='División')
+p(20,'D 309 838,c 522 839,C 551 839,k 556 870,F 601 1344,G 620 1523,m 634 1649,B 637 1681,n 607 1682,A 300 1694,H 301 1511,E 305 1333',
+'D-c 19.8,c-C 3,D-C 22.8,C-k 3,c-k 4.35,C-F 49.742,F-G 17.572,G-m 12.31,m-B 3,C-B 82.624,B-n 3,m-n 4.13,n-A 28.9,A-B 31.9,A-H 17.571,H-E 17.429,E-D 47.6,A-D 82.6,E-F 28.24,H-G 30.172',
+'E-D-c 93 20,c-C-k 92 58,D-E-F 91 02,E-F-C 82 38,H-A-n 86 45,A-B-G 86 55',
+'perimetro||D c C k F G m B n A H E|2256;lote|1 (3)|H G m n A|504.461;lote|2 (2)|E F G H|508.955;lote|3 (1)|D c k F E|1233.596;afectada|Ochava Belgrano|c C k|4.494;afectada|Ochava Mitre|m B n|4.494',rot=-14,col='D-c-C,C-k-F-G-m-B,B-n-A,D-E-H-A',wh=(1427,2449),
+t='Roque Cornelio, Pascual Isidoro, María del Tránsito, Juana Silva de Caffaro, Nicolás Silvano, Félix Américo y Juana Ceferina Caffaro y Silva',f='26 abr. 1951',y=1951,pr=ov,o='Subdivisión de la 2ª fracción en 3 lotes, con ochavas',l='Belgrano y General Mitre, a 11,50 m del arroyo de Giles',sup=2256,pd=[2072],nm='Circ. I Secc. A Mz. 63 Parc. 1, Parc. 2 y Parc. 3',tipo='División',obs='El plano da 2.256 m² medidos contra 2.389,75 m² de título.')
+p(21,'A 463 1150,D 1130 1219,E 1124 1376,C 1124 1620,B 461 1555,F 461 1307','A-D 42.2,D-E 10,E-C 15.98,D-C 25.98,C-B 42.026,B-F 15.98,F-A 10,A-B 25.98,F-E 42.133','F-A-D 84 11,A-D-E 95 25,E-C-B 84 32,C-B-F 95 50',
+'perimetro||A D E C B F|1088.8;lote|2a (9c)|A D E F|419.63;lote|2b (9b)|F E C B|669.17',rot=-14,col='A-F-B,D-E-C',wh=(1420,2443),
+t='Reinaldo Angiolini',f='4 abr. 1951',y=1951,pr=ov,o='Subdivisión del lote 2 en 2 lotes',l='Lavalle, a 14,40 m de Belgrano',sup=1088.8,pd=[1894],nm='Circ. I Secc. A Mz. 74 Parc. 9b y Parc. 9c',tipo='División',obs='El plano da 1.088,80 m² medidos contra 1.124 m² de título.')
+p(23,'D 681 715,d 712 715,a 900 715,b 1005 715,c 1109 715,e 1210 715,f 1475 715,C 1507 715,g 1510 748,B 1534 1129,h 1197 1130,i 1109 1130,j 1005 1130,A 712 1130,l 705 1028,m 697 927,r 684 747,n 903 914,q 1002 908,s 1001 1009',
+'D-d 3,d-a 18.5,a-b 10.6,b-c 10,c-e 10,e-f 26.85,f-C 3,D-C 81.95,C-g 3,f-g 4.35,g-B 37.9,C-B 40.9,B-h 33.55,h-i 8.747,i-j 10.005,j-A 29.148,A-B 81.45,A-l 10,l-m 10,m-r 17.9,r-D 3,r-d 4.092,A-D 40.9,a-n 19.398,b-q 18.635,q-s 10.026,s-j 12.147,b-j 40.808,c-i 40.811,e-h 40.83,m-n 20.045,n-q 10.626,l-s 29.951',
+'d-D-r 85 52,f-C-g 93 25,l-A-j 94 09,D-m-n 90,m-l-s 90,b-a-n 90,b-j-A 89 58',
+'perimetro||D d a b c e f C g B h i j A l m r|3334.15;lote|1|e f g B h|1289.4582;lote|2|c e h i|382.5657;lote|3|b c i j|408.1157;lote|4|a b q n|201.5749;lote|5|d a n m r|413.5368;lote|6|m n q s l|303.11;lote|7|l s j A|326.8057;afectada|Ochava Irigoyen|D d r|4.489;afectada|Ochava 9 de Julio|f C g|4.494',
+rot=-10,col='D-d-a-b-c-e-f-C,C-g-B,A-j-i-h-B,D-r-m-l-A,b-q-s-j,m-n-q',wh=(2000,1591),
+t='José Umberto, Leopoldo Antonio, Teodolina María, Rosa Aida, Carlos Federico y Helvecio Faustino Mangano y Montalbetti',f='21 abr. 1951',y=1951,pr=ov,o='Mensura y división en 7 lotes, con ochavas',l='Carlos Pellegrini entre Bernardo de Irigoyen y 9 de Julio',sup=3334.15,pd=[2684],nm='Circ. I Secc. B Mz. 116',tipo='División',obs='El plano da 3.334,15 m² medidos contra 3.749,78 m² calculados según título.')
+p(24,'a 229 844,b 388 862,c 551 879,d 712 895,e 823 906,E 871 911,r 871 961,f 869 1266,g 868 1420,h 868 1577,i 237 1495,j 236 1352,k 386 1367,l 387 1213,m 550 1230,n 711 1248',
+'a-b 10.3,b-c 10.3,c-d 10.3,d-e 7.3,e-E 3,a-E 41.2,E-r 3,e-r 4.45,r-f 19.45,f-g 10,g-h 10,E-h 42.45,h-i 40.5,i-j 8.88,j-a 32.52,a-i 41.4,b-l 22.45,l-k 10,b-k 32.45,c-m 22.45,d-n 22.45,l-m 10.3,m-n 10.3,n-f 10.3,l-f 30.9,k-g 30.9,j-k 9.64,j-g 40.54',
+'j-a-b 83 11,e-E-r 95 40,a-j-k 96 49,j-i-h 98 25,g-h-i 82 44,a-b-l 95 40',
+'perimetro||a b c d e E r f g h i j|1699.33;lote|A (4a)|a b l k j|321.94;lote|B (4b)|b c m l|230.1;lote|C (4c)|c d n m|230.1;lote|D (4d)|d e r f n|225.62;lote|E (4e)|l m n f g k|307.49;lote|F (4f)|j k g h i|379.6;existente|Ochava|e E r|4.48',
+rot=-12,col='a-b-c-d-e-E,E-r-f-g-h,a-j-i,b-l-k,l-m-n-f,j-k-g',wh=(1512,2460),
+t='Armando Feliciano Alvis',f='31 mar. 1951',y=1951,pr=hf,o='Mensura y división en 6 lotes',l='Carlos Pellegrini y Lavalle',sup=1694.85,pd=[5147],nm='Circ. I Secc. B Mz. 123 Parc. 4a, Parc. 4b, Parc. 4c, Parc. 4d, Parc. 4e y Parc. 4f',tipo='División',obs='El plano da 1.694,85 m² medidos contra 1.734,57 m² de título. La ochava ya estaba descontada del título.')
+p(25,'A 302 428,G 707 422,J 1580 409,F 1688 406,B 1797 404,C 303 1210,D 302 1150,K 302 1097,E 326 1142,H 567 956,h 592 1001',
+'A-G 160.3,G-J 343.89,J-F 44.01,F-B 44.31,A-B 592.51,B-C 669.95,C-D 24.428,D-K 21.605,K-A 258.995,C-A 305.028,K-H 118.28,H-J 451.534,K-J 569.814,E-h 120.666,h-F 490.734,D-E 7.734,H-h 20,H-G 213.35',
+'K-A-G 90 44,A-G-H 74 08,K-H-G 132 53,A-K-H 62 13',
+'perimetro||A G J F B C D K|90358.33;lote|1a (1055a)|K H G A|30000;lote|1b (1055b)|h F J G H|44709.04;afectada|1c, colectora de 20 m|D E h H K|2467.355;afectada|1d, faja ocupada por la Ruta 7|D C B F E|13181.935;existente|Franja de 20 m, art. 4º del decreto 12708|H J F h|',
+rot=-58,col='A-G-J-F-B,A-K-D-C,K-H-J,E-h-F',wh=(2000,1629),
+t='José Antonio Díaz y Quiroga',f='13 abr. 1951',y=1951,pr=ov,o='Subdivisión del lote 1 en 2 lotes, con colectora y faja de la Ruta 7',l='Ruta Nacional 7, km 94,95',sup=90358.33,pd=[4890],nm='Circ. IX Parc. 1055a y Parc. 1055b',tipo='División',obs='Descuenta la faja ya ocupada por la Ruta 7 (1,3182 ha) y cede la colectora del lote 1a (0,2467 ha). En el lote 1b la franja de 20 m queda marcada, sin cederla. El lote 1b tiene servidumbre de tránsito junto al 1a.')

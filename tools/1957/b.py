@@ -1,0 +1,21 @@
+from leer import *
+P,p=nuevo()
+FR='Ing. Héctor J. Franco'
+p(7,'A 540 1562,B 533 1310,C 640 1308,D 635 1094,H 618 489,I 873 487,E 890 1089,F 899 1308,G 905 1562','A-B 187.5,B-C 81.28,C-D 160.93,D-H 447.07,H-I 188.72,I-E 447.07,E-F 160.93,F-G 187.5,G-A 270,D-E 188.72','G-A-B 91 30,A-B-C 88 30,B-C-D 271 30,D-H-I 88 30,H-I-E 91 30,F-G-A 88 30,C-D-E 88 30',
+'perimetro|985|A B C D H I E F G|165314.77;lote|985a|A B C D E F G|80967.79;lote|956a (parte, se anexa a la 956)|D H I E|84346.98',rot=45,col='C-D-H,I-E-F-G',wh=(2000,1697),
+t='Guillermo Pablo Tapella y Caloni',f='14 ene. 1957',y=1957,pr='Agrim. Reynaldo M. Cabana',o='Mensura y subdivisión en 2 lotes',l='Villa Espil, camino de la Ruta 7 a Cucullú',sup=165314.77,pd=[1682],nm='Circ. IX Parc. 985a y 956a',tipo='División')
+p(8,'D 450 552,n 690 552,a 1088 552,A 1138 552,b 1138 600,B 1138 897,m 690 897,C 450 897','D-n 15,n-a 25.3,a-A 3,A-b 3,b-B 18.65,C-m 15,m-B 28.3,C-D 21.65,m-n 21.65','C-D-n 90,D-C-m 90,a-A-b 90,m-B-b 90',
+'perimetro|4|D n a b B m C|932.94;lote|4a|D n m C|324.75;lote|4b|n a b B m|608.19;ochava|Ochava|a A b|4.5',rot=-18,col='D-n-a-A,A-b-B,C-m-B',wh=(1322,1999),
+t='Micaela Filomena, Juan Martín y Pedro Cristóbal Salaberry e Inda',f='16 feb. 1957',y=1957,pr='Ing. Raúl Alfredo Fernández',o='Mensura y división en 2 lotes',l='Avenida Lucas Scully esquina Rivadavia',sup=932.94,pd=[1990],nm='Circ. I Secc. A Mz. 2 Parc. 4a y 4b',tipo='División')
+p(9,'a 147 188,b 182 188,c 147 218,d 376 188,e 678 188,f 923 190,g 923 628,h 678 628,i 376 628,j 147 628','a-b 3,a-c 3,b-d 17.1,d-e 27.3,e-f 22.6,f-g 39.8,g-h 22.6,h-i 27.3,i-j 20.1,c-j 37,d-i 39.943,e-h 39.865','b-a-c 89 51 30,e-f-g 90 08 30,c-j-i 90',
+'perimetro|Lotes 6 a 9|b d e f g h i j c|2788.5;lote|11a|b d i j c|798.92;lote|12a|d e h i|1089.37;lote|13a|e f g h|900.21;ochava|Ochava|a b c|4.5',rot=-13,col='a-b-d-e-f,g-h-i-j,a-c-j',wh=(2000,1707),
+t='Manuela, Juana, Adriano, Cornelio, Luis, Anacleta y Rosa López y Castro y María Castro de López',f='dic. 1956',y=1956,pr=FR,o='Mensura, división y amojonamiento de los lotes 6 a 9 de la manzana G en 3 lotes',l='Estación Solís',sup=2788.5,nm='Circ. VII Secc. A Mz. 5 Parc. 11a, 12a y 13a',tipo='División')
+p(10,'k 308 540,a 360 540,s 690 536,B 928 530,e 965 1030,g 738 1040,h 720 817,C 338 830,c 310 598','k-a 3,k-c 3,a-s 16.1,s-B 11.5,B-e 25.05,e-g 11.7,g-h 11.05,h-C 18.85,C-c 11.1,s-h 14.04','a-k-c 85 25,a-s-h 93 18,s-B-e 93 21,B-e-g 86 55,h-g-e 91 46,C-h-s 86 51,c-C-h 94 26',
+'perimetro|1|a s B e g h C c|550.25;lote|1a|a s h C c|261.96;lote|1b|s B e g h|288.29;ochava|Ochava|k a c|4.49',rot=-18,col='k-a-s-B,k-c-C',wh=(1268,1999),
+t='José Bouzas y Amalia Nivia Bouzas y Robascio',f='1957',y=1957,pr='Agrim. Daniel L. Trápaga',o='Mensura y división en 2 lotes',l='San Martín esquina Alsina',sup=550.25,pd=[3008],nm='Circ. I Secc. B Mz. 106 Parc. 1a y 1b',tipo='División')
+p(11,'a 218 170,b 1245 170,c 1245 198,d 1243 391,e 712 490,f 661 500,g 221 479,h 220 196,q 656 197','a-b 886.7,h-q 381.98,q-c 504.73,a-h 17.87,b-c 17.87,c-d 174.18,h-g 251.18,e-f 41.62,f-g 389.15,q-e 265.38','b-a-h 89 36,h-g-f 92 57,g-f-e 166 43,c-d-e 100 19,a-b-c 90 25,q-e-f 90,h-q-e 100 44',
+'perimetro|480a y sobrante|a b c d e f g h|227065;lote|480c|h q e f g|105611.25;lote|480d|q c d e|105611.25;lote|480b (sobrante)|a b c q h|15842.5',rot=-40,col='h-q-c,a-h-g,b-c-d,d-e-f',wh=(2000,1080),
+t='Ventura López',f='oct. 1956',y=1956,pr='Agrim. Osvaldo Scaccheri',o='Mensura y división en 2 parcelas y ubicación de un sobrante',l='Ruta 7, km 112',sup=227065,pd=[227],nm='Circ. V Parc. 480b, 480c y 480d',tipo='División')
+p(12,'E 125 200,N 530 199,A 942 197,B 938 823,C 745 870,M 529 870,D 125 870','E-N 546.48,N-A 556,A-B 855.82,B-C 250.5,C-M 297.88,M-D 546.7,D-E 915.65,N-M 916.08','D-E-N 90 01 20,E-D-M 90 01 20,N-A-B 88 58 20,A-B-C 104 59 10,B-C-M 165 59 50,E-N-M 89 59 10,D-M-N 89 58 10',
+'perimetro|882 y 883|E N A B C M D|995243;lote|882a|E N M D|500600;lote|883a|N A B C M|494643',rot=-46,col='E-N-A,D-M-C',wh=(2000,1703),
+t='Aída Rosa Panzarini',f='1957',y=1957,pr='Ing. Adolfo M. Panzarini',o='Mensura y división de los lotes 4 y 5',l='Ruta 7, cerca del km 131',sup=995243,pd=[614,8645],nm='Circ. VIII Parc. 882a y 883a',tipo='División')

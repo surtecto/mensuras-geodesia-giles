@@ -1,0 +1,159 @@
+{
+ "3": {
+  "con": "Manzana 154",
+  "en": "ci=='I' and se=='B' and mz=='154' and pa in ['9','10','11a','12a']",
+  "mueve": 2,
+  "por": "Nomenclatura sellada: los lotes son las parcelas 9, 10, 11a y 12a de la manzana 154"
+ },
+ "8": {
+  "en": "ci=='I' and se=='A' and mz=='77' and pa=='7'",
+  "mueve": 2,
+  "por": "Nomenclatura sellada: es la parcela 7 de la manzana 77"
+ },
+ "12": {
+  "lado": [
+   "E",
+   "D",
+   0,
+   [
+    5566304.9,
+    6187867.3
+   ],
+   [
+    5566484.8,
+    6187570.5
+   ]
+  ],
+  "mueve": 3,
+  "por": "Nomenclatura sellada: el lote 1 es la parcela 1750a; el quiebre del límite sur es el de 2024"
+ },
+ "18": {
+  "lado": [
+   "n111",
+   "n126",
+   0,
+   [
+    5550736.7,
+    6192209.7
+   ],
+   [
+    5550945.1,
+    6191308.2
+   ]
+  ],
+  "mueve": 2,
+  "por": "Los números de lote son los de parcela: atado al frente de las parcelas 240 a 248"
+ },
+ "30": {
+  "lado": [
+   "W",
+   "A",
+   29,
+   "A",
+   "F"
+  ],
+  "mueve": 4,
+  "por": "Linda con el plano 94-29-1951, y la partida 1282 es hoy la parcela 43f"
+ },
+ "1": {
+  "en": "ci=='I' and se=='A' and mz=='65' and pa in ['3d','3f','3g']",
+  "mueve": 2,
+  "por": "La guía 5258 es hoy la parcela 3f de la manzana 65, y el lote 2a la 3d"
+ },
+ "49": {
+  "lado": [
+   "v8",
+   "v89",
+   0,
+   [
+    5550495.98,
+    6188008.4
+   ],
+   [
+    5550780.37,
+    6187888.82
+   ]
+  ],
+  "mueve": 0,
+  "por": "Atado a los frentes de las manzanas 186 a 190 de hoy sobre Juan Pérez Ovide, con menos de 1,5 m de diferencia"
+ },
+ "36": {
+  "lado": [
+   "d",
+   "Z",
+   0,
+   [
+    5550153.84,
+    6188152.56
+   ],
+   [
+    5550415.69,
+    6188071.46
+   ]
+  ],
+  "mueve": 0,
+  "por": "Las manzanas A a D son las 185e, 185d, 185c y 185b: atado a sus frentes norte"
+ },
+ "53": {
+  "lado": [
+   "a",
+   "g",
+   0,
+   [
+    5552287.6,
+    6186774.5
+   ],
+   [
+    5552229.7,
+    6186645.9
+   ]
+  ],
+  "mueve": 1,
+  "por": "El lote A y el 13a forman hoy la parcela 12b de la quinta 1"
+ },
+ "54": {
+  "lado": [
+   "a",
+   "c",
+   53,
+   "f",
+   "e"
+  ],
+  "mueve": 1,
+  "por": "Linda al norte con el 94-53-1951: su lote A y el 13b forman hoy la 13c, y el lote B es la 14a"
+ },
+ "56": {
+  "lado": [
+   "f",
+   "e",
+   0,
+   [
+    5550778.7,
+    6189243.3
+   ],
+   [
+    5550795.3,
+    6189236.7
+   ]
+  ],
+  "mueve": 1,
+  "por": "El lote A es la parcela 1d de la manzana 43"
+ },
+ "63": {
+  "lado": [
+   "M",
+   "K",
+   0,
+   [
+    5564178.41,
+    6204203.29
+   ],
+   [
+    5564116.76,
+    6204121.43
+   ]
+  ],
+  "mueve": 0,
+  "por": "Es el bosquecillo del plano 94-90-1946, con la misma superficie"
+ }
+}

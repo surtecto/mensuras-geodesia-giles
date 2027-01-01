@@ -47,7 +47,7 @@ for n in sorted(D):
     base=base|{'parcelas_2024_lista':inter}
     if 'de' not in q and not RESERVA: # plano escaneado sobre el mapa: semejanza entre los vertices del dibujo y los del poligono
         e=w/q['wh'][0] if q['wh'] else 1; ks=[v for v in q['v'] if v in J['V']]; x=np.array([q['v'][v] for v in ks],float)*e*[1,-1]; Y=np.array([J['V'][v] for v in ks]); mx,my=x.mean(0),Y.mean(0); A,B=x-mx,Y-my; t=(A**2).sum(); c1,c2=(A*B).sum()/t,(A[:,0]*B[:,1]-A[:,1]*B[:,0]).sum()/t; M=np.array([[c1,-c2],[c2,c1]]); res=np.sqrt((((A@M.T)-B)**2).sum(1).mean())
-        if res<.045*size: base['georef']=[[round(z,7) for z in TR.transform(*((np.array(p)*[1,-1]-mx)@M.T+my))][::-1] for p in((0,0),(w,0),(0,h))]; base['georef_error_m']=round(res,1)
+        if res<.045*size and not(not q['wh'] and abs(math.hypot(c1,c2)-1)<.03): base['georef']=[[round(z,7) for z in TR.transform(*((np.array(p)*[1,-1]-mx)@M.T+my))][::-1] for p in((0,0),(w,0),(0,h))]; base['georef_error_m']=round(res,1)
         else: print('sin superponer',n,round(100*res/size,1),'%')
     pl.append(base)
 def esc(n,o): json.dump(o,open(R+f'data/{y}/{n}','w'),ensure_ascii=False,separators=(',',':'))

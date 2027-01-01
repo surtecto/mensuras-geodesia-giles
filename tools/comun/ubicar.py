@@ -4,7 +4,7 @@ import sys,importlib,pickle,glob,os,re
 sys.path.insert(0,'/home/user/work/s'); import refit as RF; from refit import *
 def cargar(y):
     D={}
-    for f in sorted(glob.glob(f'/home/user/work/s/t{y}/*.py')): D.update(importlib.import_module(f't{y}.'+os.path.basename(f)[:-3]).P)
+    for f in sorted(glob.glob(f'/home/user/work/s/t{y}/*.py')): D.update(getattr(importlib.import_module(f't{y}.'+os.path.basename(f)[:-3]),'P',{}))
     RF.D.clear(); RF.D.update(D); RF.VIAL.clear(); RF.VIAL.update(k for k,q in D.items() if any(p[0]=='afectada' for p in q['polys'])); return D
 root=G.pa.str.extract(r'^(\d+)')[0].astype(float)
 def nomen(s):

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "anios": [
   {
    "anio": 1945,
@@ -81,6 +81,20 @@
    ]
   },
   {
+   "anio": 1951,
+   "carpeta": "1951",
+   "planos": 63,
+   "faltan": [
+    22,
+    26,
+    35,
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
    "anio": 1953,
    "carpeta": "1953",
    "planos": 53,
@@ -129,6 +143,12 @@
    "faltan": [
     22
    ]
+  },
+  {
+   "anio": 1957,
+   "carpeta": "1957",
+   "planos": 58,
+   "faltan": []
   },
   {
    "anio": 1961,
@@ -206,6 +226,21 @@
    ]
   },
   {
+   "anio": 1972,
+   "carpeta": "1972",
+   "planos": 65,
+   "faltan": [
+    3,
+    22,
+    31,
+    33,
+    49,
+    50,
+    57,
+    63
+   ]
+  },
+  {
    "anio": 1977,
    "carpeta": "1977",
    "planos": 70,
@@ -248,6 +283,15 @@
    "carpeta": "1981",
    "planos": 30,
    "faltan": []
+  },
+  {
+   "anio": 1982,
+   "carpeta": "1982",
+   "planos": 28,
+   "faltan": [
+    6,
+    8
+   ]
   },
   {
    "anio": 1991,
@@ -375,6 +419,22 @@
    "carpeta": "2003",
    "planos": 13,
    "faltan": []
+  },
+  {
+   "anio": 2004,
+   "carpeta": "2004",
+   "planos": 31,
+   "faltan": [
+    28
+   ]
+  },
+  {
+   "anio": 2005,
+   "carpeta": "2005",
+   "planos": 27,
+   "faltan": [
+    2
+   ]
   }
  ],
  "inventario": {
