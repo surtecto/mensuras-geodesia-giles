@@ -1,0 +1,27 @@
+{
+ "cert": {
+  "1": "Es la parcela 15b actual. Esa parcela está dibujada en 2024 con otra forma (unos 50 por 45 m) y el plano mide 40 por 55,15 m: se dibujó con las medidas del plano, apoyado en el lindero oeste.",
+  "3": "Coinciden los lindes entre los lotes y el costado norte. Las parcelas de 2024 son unos 10 m más cortas que el plano y el borde este de la 1293c cambió por una subdivisión posterior.",
+  "10": "El camino, el lindero norte y la división entre los dos lotes están en su lugar. Las parcelas de 2024 dan unos 150 m más de largo que el plano hacia el sur, y el arroyo no coincide con el límite actual.",
+  "19": "Coinciden los bordes norte, este y oeste. Las parcelas de 2024 tienen unos 60 m menos de fondo que el plano, por eso el límite sur y las divisiones entre lotes no coinciden del todo.",
+  "28": "Son las parcelas 867g y 867h actuales. El plano mide 116,90 m sobre el camino y hoy la parcela tiene 89 m: la diferencia, hacia el noreste, quedó en el camino actual.",
+  "24": "Coinciden el borde del ferrocarril y el lindero entre las parcelas 118b y 118c. Los demás bordes no: la franja del camino cae en buena parte sobre el camino actual, al este de la 118c.",
+  "34": "Coinciden los linderos y la partida, pero la parcela de 2024 tiene entre 119 y 130 m de ancho y el plano mide 142: la media calle del plano cae sobre el camino actual.",
+  "36": "El agrimensor midió solo la franja para el camino; el resto está dibujado según el título y los bordes no coinciden del todo con las parcelas de 2024."
+ },
+ "obs": {
+  "2": "El borde del camino coincide con el parcelario de 2024. Hacia el noreste y el sudeste hoy hay una calle de unos 17 m donde el plano llega hasta el lindero.",
+  "6": "Hacia el noroeste el plano es unos 10 m más ancho que las parcelas 1517m y 1517n actuales.",
+  "13": "Los lotes se llevaron a los límites actuales de las parcelas 2a a 2n, que tienen otro reparto: en el plano el terreno mide 650 m sobre la vía y hoy 612 m.",
+  "18": "Se ubicó por los bordes de la manzana y la distancia a Ituzaingó. Adentro, las parcelas 11d, 11e y 12a figuran en 2024 corridas: hoy hay una parcela 13 de unos 8 m de frente que el plano no muestra.",
+  "23": "El camino y los bordes norte y oeste coinciden. Hacia el sur las parcelas 1587 actuales terminan unos 55 m antes que en el plano.",
+  "24": "El plano fue anulado por expediente.",
+  "27": "Los bordes norte y oeste coinciden. Hacia el sur la parcela 933e actual termina unos 45 m antes que en el plano.",
+  "31": "Los lotes 118aa y 118ab ya no existen: el costado sur es hoy el cruce de las rutas 7 y 41 y lo que queda es la parcela 118df. Se ubicó con dos planos de 1961 del mismo lugar.",
+  "50": "El contorno coincide. La división entre la 12a y la 12b está en otro lugar en 2024.",
+  "56": "La parcela 2a actual es un 17 % más chica que en el plano.",
+  "57": "Los lotes 12e a 12g se volvieron a dividir después; se ubicó con un plano de 1957 de la 12d.",
+  "60": "La Mz. 2 coincide con las parcelas de 2024. La Mz. 1 y la Fracc. I se lotearon de nuevo: los lotes del plano se llevaron al contorno actual de cada manzana y no coinciden con las parcelas de hoy."
+ },
+ "sin": {}
+}
