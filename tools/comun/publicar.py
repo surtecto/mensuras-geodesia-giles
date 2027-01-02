@@ -11,6 +11,7 @@ y=sys.argv[1]; RESERVA=int(y)>=1970 # años con titulares que pueden vivir: la w
 R='/home/user/surtecto/mensuras-geodesia-giles/'; W=f'/home/user/work/{y}/'; TR=Transformer.from_crs(22185,4326,always_xy=True)
 D=cargar(y); AJ=pickle.load(open(W+'aj.pkl','rb')); U=pickle.load(open(W+'ubi.pkl','rb')); cad={p['n']:p for p in json.load(open('/tmp/cadena.json'))['PL'] if p['y']==int(y)}
 f=f'/home/user/work/s/dudas{y}.json'; Q=json.load(open(f)) if os.path.exists(f) else dict(cert={},obs={},sin={})
+for _k in ('cert','obs','sin'): Q.setdefault(_k,{})
 MET={'nomenclatura':'Nomenclatura catastral sellada en el plano','partida':'Partida (Guía de Contribución) anotada en el plano','parcela, otra circ.':'Número de parcela sellado en el plano; la circunscripción cambió'}
 for d in('data',)+(() if RESERVA else ('planos',)): os.makedirs(R+f'{d}/{y}',exist_ok=True)
 def ll(g,nd=7):
@@ -50,7 +51,7 @@ for n in sorted(D):
         if res<.045*size and not(not q['wh'] and abs(math.hypot(c1,c2)-1)<.03): base['georef']=[[round(z,7) for z in TR.transform(*((np.array(p)*[1,-1]-mx)@M.T+my))][::-1] for p in((0,0),(w,0),(0,h))]; base['georef_error_m']=round(res,1)
         else: print('sin superponer',n,round(100*res/size,1),'%')
     pl.append(base)
-def esc(n,o): json.dump(o,open(R+f'data/{y}/{n}','w'),ensure_ascii=False,separators=(',',':'))
+def esc(n,o): json.dump(o,open(R+f'data/{y}/{n}','w'),default=lambda x:x.tolist(),ensure_ascii=False,separators=(',',':'))
 for a,b in(('mensuras',per),('lotes',lot),('medidas',med)): esc(a+'.geojson',dict(type='FeatureCollection',name=f'{a}_{y}',features=b))
 esc('planos.json',pl); f=R+'data/anios.json'; A=json.load(open(f)); A['anios']=sorted([a for a in A['anios'] if a['anio']!=int(y)]+[dict(anio=int(y),carpeta=y,planos=len(pl),faltan=[i for i in range(1,max(D)+1) if i not in D])],key=lambda a:a['anio']); A['actualizado']=str(datetime.date.today()); json.dump(A,open(f,'w'),ensure_ascii=False,indent=1)
 print(Counter(p['certeza'] for p in pl),len(per),len(lot),'superponibles',sum('georef' in p for p in pl)); print('aproximadas',[p['n'] for p in pl if p['certeza']=='aproximada']); print('afectadas',sum(z['properties']['tipo']=='afectada' for z in lot),Counter(p['tipo'] for p in pl))
