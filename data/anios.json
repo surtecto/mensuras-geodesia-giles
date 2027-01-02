@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01",
+ "actualizado": "2027-01-02",
  "anios": [
   {
    "anio": 1945,
@@ -255,6 +255,20 @@
    ]
   },
   {
+   "anio": 1973,
+   "carpeta": "1973",
+   "planos": 41,
+   "faltan": [
+    8,
+    14,
+    16,
+    35,
+    36,
+    39,
+    40
+   ]
+  },
+  {
    "anio": 1977,
    "carpeta": "1977",
    "planos": 70,
@@ -317,6 +331,14 @@
     7,
     19,
     20
+   ]
+  },
+  {
+   "anio": 1984,
+   "carpeta": "1984",
+   "planos": 45,
+   "faltan": [
+    39
    ]
   },
   {
@@ -469,6 +491,12 @@
    "faltan": [
     4
    ]
+  },
+  {
+   "anio": 2007,
+   "carpeta": "2007",
+   "planos": 27,
+   "faltan": []
   }
  ],
  "inventario": {

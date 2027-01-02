@@ -159,5 +159,22 @@
   "mueve": 8,
   "dr": 8,
   "por": "Nomenclatura catastral que el plano asigna, vigente"
+ },
+ "47": {
+  "lado": [
+   "B",
+   "n",
+   0,
+   [
+    5559162.4,
+    6200024.4
+   ],
+   [
+    5558834.4,
+    6199678.8
+   ]
+  ],
+  "mueve": 0,
+  "por": "límite actual con la 1588a"
  }
 }

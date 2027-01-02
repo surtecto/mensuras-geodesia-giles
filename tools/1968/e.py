@@ -28,3 +28,5 @@ t='Zulema Haydeé Cantisani',f='30 oct. 1968',y=1968,pr=BR,o='División de la pa
 p(52,'A 623 411,B 999 414,k 980 623,q 945 1012,X 938 1086,o 861 1087,D 611 1090,n 620 619','A-B 14.6,B-k 8.03,k-q 14.95,q-X 3,X-o 3,o-q 4.5,o-D 9.7,D-n 18.3,n-A 8,n-k 14.01','n-A-B 91 02,A-B-k 84 46,n-D-o 87 04,o-X-q 97 08',
 'perimetro||A B k q o D n|351.05;lote|3c|A B k n|114.38;lote|3d|n k q o D|236.67;ochava|Ochava|o X q|4.47',rot=70,col='A-n-D,B-k-q-X,D-o-X',wh=(2000,1637),
 t='Serviliano Claín',f='30 oct. 1968',y=1968,pr=BR,o='División de la parcela 3a en 2 parcelas',l='Esquina de Chacabuco y Francisco Suero',sup=351.05,pd=[4724],nm='Circ. I Secc. A Mz. 12 Parc. 3c y 3d',tipo='División')
+# 47: el este de la 1618a va sobre el limite actual con la 1588a (asi lo deja tambien el 94-21-1973); el parcelario es unos 55 m mas angosto que el plano
+P[47]['exact']=dict(A=(8863.6,20306.3),I=(8884.1,20286.8),B=(9162.4,20024.4),n=(8834.4,19678.8),C=(8802.3,19641.3),u=(8621.9,19805.7),D=(8568.9,19855.0),E=(8597.7,19919.9),V=(8650.7,19872.5),F=(8664.8,19859.9),t=(8680.8,19821.9))
